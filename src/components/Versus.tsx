@@ -5,10 +5,11 @@ import { VsReport } from './VsReport';
 import { rankWithReasons } from '../lib/ranking';
 import { byId, products } from '../data';
 import type { Filmable, Product } from '../data/types';
-import { scoresFor } from '../lib/scoring';
+import { compareRows, filmingOnly, headScore } from '../lib/scoring';
 import { money, specFor } from '../lib/specRows';
 import { verdict, type Priority } from '../lib/verdict';
-import { CountUp, DuelMatrix, go, ScoreRoll, scoreRows, SIDES } from './Bits';
+import { CountUp, DuelMatrix, go, ScoreRoll, SIDES } from './Bits';
+import { reportUrl, specDates } from './SpecSource';
 import { BrandLogo } from './BrandLogo';
 import { VideoSection } from './Detail';
 import { ProductImage } from './ProductImage';
@@ -152,24 +153,25 @@ export function Versus({ slots }: { slots: (Product | undefined)[] }) {
 
           <div className="panel">
             <h2>Scores</h2>
+            {filmingOnly(items) && <p className="muted score-note">Cinema cameras are scored on filming only, so there is no overall score to compare here.</p>}
             {duo ? (
               <div className="duel">
-                {scoreRows(a!).map(([label, va], i) => {
-                  const vb = scoreRows(b!)[i][1];
+                {compareRows([a!, b!]).map(([label, [va, vb]]) => {
+                  const both = va != null && vb != null;
                   return (
                     <div key={label} className="duel-row">
                       <div className="duel-bar left">
-                        <span className={`dv ${va > vb ? 'win' : ''}`}>{va}</span>
+                        <span className={`dv ${both && va > vb ? 'win' : ''}`}>{va ?? '—'}</span>
                         <div className="dtrack">
-                          <div className="dfill a" style={{ width: `${va}%` }} />
+                          <div className="dfill a" style={{ width: `${va ?? 0}%` }} />
                         </div>
                       </div>
                       <div className="duel-label">{label}</div>
                       <div className="duel-bar">
                         <div className="dtrack">
-                          <div className="dfill b" style={{ width: `${vb}%` }} />
+                          <div className="dfill b" style={{ width: `${vb ?? 0}%` }} />
                         </div>
-                        <span className={`dv ${vb > va ? 'win' : ''}`}>{vb}</span>
+                        <span className={`dv ${both && vb > va ? 'win' : ''}`}>{vb ?? '—'}</span>
                       </div>
                     </div>
                   );
@@ -177,10 +179,10 @@ export function Versus({ slots }: { slots: (Product | undefined)[] }) {
               </div>
             ) : (
               <div className="multi-scores">
-                {scoreRows(items[0]).map(([label], r) => {
-                  const vals = items.map((p) => scoreRows(p)[r]?.[1] ?? 0);
-                  const top = Math.max(...vals);
-                  const unique = vals.filter((x) => x === top).length === 1;
+                {compareRows(items).map(([label, vals]) => {
+                  const nums = vals.filter((x): x is number => x != null);
+                  const top = Math.max(...nums);
+                  const unique = nums.length > 1 && nums.filter((x) => x === top).length === 1;
                   return (
                     <div key={label} className="ms-group">
                       <div className="ms-label">{label}</div>
@@ -188,9 +190,9 @@ export function Versus({ slots }: { slots: (Product | undefined)[] }) {
                         <div key={p.id} className="ms-row">
                           <span className={`ms-name ${side(p)}-text`}>{p.model}</span>
                           <div className="dtrack">
-                            <div className={`dfill ${side(p)}`} style={{ width: `${vals[i]}%` }} />
+                            <div className={`dfill ${side(p)}`} style={{ width: `${vals[i] ?? 0}%` }} />
                           </div>
-                          <span className={`dv ${unique && vals[i] === top ? 'win' : ''}`}>{vals[i]}</span>
+                          <span className={`dv ${unique && vals[i] === top ? 'win' : ''}`}>{vals[i] ?? '—'}</span>
                         </div>
                       ))}
                     </div>
@@ -242,6 +244,12 @@ export function Versus({ slots }: { slots: (Product | undefined)[] }) {
                 ))}
               </table>
             </div>
+            <p className="muted small spec-dates">
+              {specDates(items)} Each product’s page lists its sources.{' '}
+              <a href={reportUrl(items)} target="_blank" rel="noreferrer">
+                Report a mistake
+              </a>
+            </p>
           </div>
 
           {filmable && (
@@ -331,8 +339,14 @@ function VerdictPanel({ v }: { v: ReturnType<typeof verdict> }) {
     <div className={`verdict v-${v.level}`}>
       <div className="verdict-head">
         <div className="delta">
-          {v.delta > 0 ? '+' : v.delta < 0 ? '−' : ''}
-          <CountUp value={Math.abs(v.delta)} />
+          {v.delta == null ? (
+            '—'
+          ) : (
+            <>
+              {v.delta > 0 ? '+' : v.delta < 0 ? '−' : ''}
+              <CountUp value={Math.abs(v.delta)} />
+            </>
+          )}
         </div>
         <div>
           <h2>{v.title}</h2>
@@ -413,7 +427,7 @@ function Ranking({ items, priority, side }: { items: Product[]; priority: Priori
               </div>
             </div>
             <span className="rank-score">
-              <ScoreRoll value={r.score} delay={0.15 * (r.rank - 1)} />
+              {r.score == null ? '—' : <ScoreRoll value={r.score} delay={0.15 * (r.rank - 1)} />}
             </span>
           </li>
         ))}
@@ -471,7 +485,7 @@ function Suggestions() {
           <button key={x + y} className="pair" onClick={() => go(`/vs/${x}/${y}`)}>
             {name(x)} <span className="muted">vs</span> {name(y)}
             <small className="muted">
-              {scoresFor(products.find((p) => p.id === x)!).overall} → {scoresFor(products.find((p) => p.id === y)!).overall}
+              {headScore(byId(x)!, [byId(y)!])} → {headScore(byId(y)!, [byId(x)!])}
             </small>
           </button>
         ))}

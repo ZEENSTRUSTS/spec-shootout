@@ -10,6 +10,7 @@ import { Home } from './components/Home';
 import { Page } from './components/Page';
 import { Chrome } from './components/Chrome';
 import { ProductImage } from './components/ProductImage';
+import { reportUrl } from './components/SpecSource';
 import KineticGrid from './components/ui/kinetic-grid';
 import Noise from './components/ui/Noise';
 
@@ -87,7 +88,7 @@ export default function App() {
   const picked = compare.map((id) => byId(id)!).filter(Boolean);
 
   return (
-    <>
+    <div className="site" data-sec={active}>
       <div className="aurora" aria-hidden>
         <span className="a1" />
         <span className="a2" />
@@ -95,7 +96,7 @@ export default function App() {
         <span className="a4" />
       </div>
       <KineticGrid />
-      <Noise fixed zIndex={90} opacity={0.032} size={1} contrast={0.4} fps={GRAIN_FPS} blendMode="overlay" className="film-grain" />
+      <Noise fixed zIndex={90} opacity={0.022} size={1} contrast={0.4} fps={GRAIN_FPS} blendMode="overlay" className="film-grain" />
       <div className="app">
         <header className="top">
           <button className="logo" onClick={() => go('/home')}>
@@ -139,10 +140,28 @@ export default function App() {
         )}
 
         <footer>
-          Specs compiled from manufacturer data at launch; firmware updates can add features. Scores use this app’s own formula — open any product to see the weights. Photos
-          are credited on each product page. Always confirm with the manufacturer before buying.
+          <div className="ft-mark">
+            Spec
+            <br />
+            <span>Shootout</span>
+          </div>
+          <div className="ft-links">
+            {NAV.map(([k, l]) => (
+              <button key={k} data-sec={k} onClick={() => go(`/${k}`)}>
+                {l}
+              </button>
+            ))}
+          </div>
+          <p>
+          Products released since 2024 were checked against the makers’ own pages or trusted reviews; each product page lists its sources and the date. Older products
+          haven’t been re-checked yet, and firmware updates can add features, so confirm with the maker before you buy. Scores use our own formula: open any product to see
+          the weights. Photos are credited on each product page.{' '}
+          <a href={reportUrl()} target="_blank" rel="noreferrer">
+            Report a mistake
+          </a>
+          </p>
         </footer>
       </div>
-    </>
+    </div>
   );
 }

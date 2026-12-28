@@ -2,7 +2,7 @@
  * Site-wide "camera body" layer: first-visit aperture intro, shutter page transitions,
  * magnetic controls + card spotlight, scroll progress, header behaviour and background parallax.
  */
-import { useEffect, useId, useRef } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { bladeLines, DESKTOP, EASE, gsap, irisPath, isDesktop, markIntroDone, reducedMotion, ScrollTrigger, useGSAP } from '../lib/motion';
 import { registerShutter } from './Bits';
 
@@ -33,15 +33,15 @@ export function setIris(svg: SVGSVGElement | null, R: number, r: number, rot: nu
 /* ═══════════════════ First-visit intro ═══════════════════ */
 function Intro() {
   const ref = useRef<HTMLDivElement>(null);
-  const first = typeof sessionStorage !== 'undefined' && !sessionStorage.getItem('ss-intro') && !location.search.includes('nointro');
+  // Decided once, on load. React alone adds/removes the overlay: removing the node by hand here made
+  // React crash (blank page) on the next route change, when it tried to remove the same node again.
+  const [playing, setPlaying] = useState(
+    () => typeof sessionStorage !== 'undefined' && !sessionStorage.getItem('ss-intro') && !location.search.includes('nointro') && !reducedMotion(),
+  );
   useGSAP(
     () => {
       const el = ref.current;
       if (!el) return markIntroDone();
-      if (!first || reducedMotion()) {
-        el.remove();
-        return markIntroDone();
-      }
       sessionStorage.setItem('ss-intro', '1');
       const svg = el.querySelector('svg')!;
       const num = el.querySelector<HTMLElement>('.intro-count')!;
@@ -49,9 +49,7 @@ function Intro() {
       const R = 100;
       const tl = gsap.timeline({
         defaults: { ease: EASE.expo },
-        onComplete: () => {
-          el.remove();
-        },
+        onComplete: () => setPlaying(false),
       });
       tl.from('.intro-word span', { yPercent: 120, duration: 0.9, stagger: 0.035 }, 0.1)
         .from('.intro-meta > *', { autoAlpha: 0, y: 8, duration: 0.6, stagger: 0.08 }, 0.25)
@@ -65,7 +63,7 @@ function Intro() {
     },
     { scope: ref },
   );
-  if (!first) return null;
+  if (!playing) return null;
   return (
     <div ref={ref} className="intro" aria-hidden>
       <Aperture className="intro-iris" />
@@ -89,11 +87,18 @@ function Intro() {
 function Shutter() {
   const ref = useRef<HTMLDivElement>(null);
   const busy = useRef(false);
+  const next = useRef<(() => void) | null>(null); // where the closing shutter will land
   const { contextSafe } = useGSAP({ scope: ref });
   useEffect(() => {
     const run = contextSafe((path: string, swap: () => void) => {
-      if (busy.current) return swap();
+      if (busy.current) {
+        // clicked again mid-transition: the latest click wins
+        if (next.current) next.current = swap;
+        else swap();
+        return;
+      }
       busy.current = true;
+      next.current = swap;
       const tl = gsap.timeline({ onComplete: () => void (busy.current = false) });
       const el = ref.current!;
       tl.set(el, { autoAlpha: 1 })
@@ -101,7 +106,11 @@ function Shutter() {
         .fromTo('.sh-bot', { yPercent: 101 }, { yPercent: 0, duration: 0.36, ease: EASE.in }, 0)
         // the brand mark fades up out of the dark, turning like an aperture, then dissolves as the page opens
         .fromTo('.sh-center', { autoAlpha: 0, scale: 0.7, rotation: -60, filter: 'blur(6px)' }, { autoAlpha: 0.9, scale: 1, rotation: 0, filter: 'blur(0px)', duration: 0.38, ease: EASE.expo }, 0.14)
-        .add(swap, 0.38)
+        .add(() => {
+          const land = next.current;
+          next.current = null;
+          land?.();
+        }, 0.38)
         .to('.sh-center', { autoAlpha: 0, scale: 1.25, filter: 'blur(4px)', duration: 0.3, ease: EASE.in }, 0.6)
         .to('.sh-top', { yPercent: -101, duration: 0.7, ease: EASE.expo }, 0.66)
         .to('.sh-bot', { yPercent: 101, duration: 0.7, ease: EASE.expo }, 0.66)

@@ -1,12 +1,13 @@
 import { forwardRef, useEffect, useState } from 'react';
 import type { Filmable, Product } from '../data/types';
-import { scoresFor } from '../lib/scoring';
+import { compareRows, filmingOnly, scoresFor } from '../lib/scoring';
 import { money, specFor } from '../lib/specRows';
 import { verdict, type Priority } from '../lib/verdict';
 import { inlineImage } from '../lib/exporter';
-import { rankWithReasons } from '../lib/ranking';
-import { DuelMatrix, scoreRows, SIDES } from './Bits';
+import { priorityScore, rankWithReasons } from '../lib/ranking';
+import { DuelMatrix, SIDES } from './Bits';
 import { photosFor, ProductImage } from './ProductImage';
+import { specDates } from './SpecSource';
 
 const PRIORITY_LABEL: Record<Priority, string> = { hybrid: 'All-round / hybrid', photo: 'Mostly photo', video: 'Mostly video', flight: 'Flying' };
 const NOUN: Record<Product['kind'], string> = { camera: 'Camera', drone: 'Drone', gimbal: 'Gimbal' };
@@ -30,10 +31,8 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
 
   const duo = items.length === 2;
   const v = duo ? verdict(items[0], items[1], priority) : null;
-  const score = (p: Product) => {
-    const s = scoresFor(p);
-    return priority === 'photo' ? s.photo : priority === 'video' ? s.video : priority === 'flight' ? s.flight ?? s.overall : s.overall;
-  };
+  const film = priority !== 'photo' && filmingOnly(items);
+  const score = (p: Product) => (priority === 'photo' && scoresFor(p).basis === 'film' && !scoresFor(p).photo ? '—' : priorityScore(p, priority, items));
   const filmable = items.every((p) => p.kind !== 'gimbal');
   const date = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -50,7 +49,7 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
           <span className="rp-date">{date}</span>
         </div>
         <h1>{items.map((p) => p.model).join('  vs  ')}</h1>
-        <p className="rp-sub">Comparison report · Priority: {PRIORITY_LABEL[priority]}</p>
+        <p className="rp-sub">Comparison report · {film ? 'Compared on filming only' : `Priority: ${PRIORITY_LABEL[priority]}`}</p>
 
         <div className={`rp-products n${items.length}`}>
           {items.map((p, i) => (
@@ -72,8 +71,7 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
         <section className={`rp-card rp-verdict v-${v.level}`} data-block>
           <div className="rp-vhead">
             <span className="rp-delta">
-              {v.delta > 0 ? '+' : v.delta < 0 ? '−' : ''}
-              {Math.abs(v.delta)}
+              {v.delta == null ? '—' : `${v.delta > 0 ? '+' : v.delta < 0 ? '−' : ''}${Math.abs(v.delta)}`}
             </span>
             <div>
               <h2>{v.title}</h2>
@@ -123,7 +121,7 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
                       </div>
                     )}
                   </div>
-                  <span className="rp-score">{r.score}</span>
+                  <span className="rp-score">{r.score ?? '—'}</span>
                 </li>
               );
             })}
@@ -134,9 +132,9 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
       <section className="rp-card" data-block>
         <h2>Scores</h2>
         <div className="rp-scores">
-          {scoreRows(items[0]).map(([label], r) => {
-            const vals = items.map((p) => scoreRows(p)[r]?.[1] ?? 0);
-            const top = Math.max(...vals);
+          {compareRows(items).map(([label, vals]) => {
+            const nums = vals.filter((x): x is number => x != null);
+            const top = Math.max(...nums);
             return (
               <div key={label} className="rp-sgroup">
                 <span className="rp-slabel">{label}</span>
@@ -144,9 +142,9 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
                   <div key={p.id} className="rp-srow">
                     <span className={`rp-sname ${SIDES[i]}-text`}>{p.model}</span>
                     <div className="rp-track">
-                      <div className={`rp-fill ${SIDES[i]}`} style={{ width: `${vals[i]}%` }} />
+                      <div className={`rp-fill ${SIDES[i]}`} style={{ width: `${vals[i] ?? 0}%` }} />
                     </div>
-                    <span className={`rp-sval ${vals[i] === top && vals.filter((x) => x === top).length === 1 ? 'win' : ''}`}>{vals[i]}</span>
+                    <span className={`rp-sval ${vals[i] === top && nums.length > 1 && nums.filter((x) => x === top).length === 1 ? 'win' : ''}`}>{vals[i] ?? '—'}</span>
                   </div>
                 ))}
               </div>
@@ -203,8 +201,7 @@ export const VsReport = forwardRef<HTMLDivElement, { items: Product[]; priority:
       )}
 
       <footer className="rp-foot" data-block>
-        Specs compiled from manufacturer data at launch; firmware updates can add features. Scores use Spec Shootout’s own formula. Always confirm with the manufacturer before
-        buying.
+        {specDates(items)} Firmware updates can add features. Scores use Spec Shootout’s own formula. Confirm with the maker before you buy.
       </footer>
     </div>
   );

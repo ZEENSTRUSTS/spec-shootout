@@ -16,6 +16,7 @@ export const SENSOR_SCORE: Record<SensorSize, number> = {
   '1/2-inch': 22,
   '1/2.3-inch': 18,
   '1/1.28-inch': 40,
+  '1/1.8-inch': 27,
   '1/1.9-inch': 26,
   '1/1.1-inch': 44,
   '1.4-inch': 54,
@@ -50,8 +51,30 @@ export function videoStats(all: VideoMode[]) {
   const maxFps = Math.max(0, ...use.map(modeMaxFps));
   const fast4k = fourK.filter((m) => m.fps.some((f) => f >= 50));
   const crop4k60 = fast4k.length ? Math.min(...fast4k.map((m) => m.crop ?? 1)) : null;
-  return { maxWidth, fullWidth4k, any4k, maxFps, crop4k60 };
+  // the fastest mode at 1080p or larger; many cameras only reach their top number in a small 720p picture
+  const slowMo = Math.max(0, ...use.filter((m) => modeWidth(m) >= 1900).map(modeMaxFps));
+  const maxFpsWidth = Math.max(0, ...use.filter((m) => modeMaxFps(m) === maxFps).map(modeWidth));
+  // 4K or larger, so a camera that films its whole sensor in 6K or 8K gets the credit (360° video is a different thing)
+  const big = use.filter((m) => modeWidth(m) >= 3800 && !/360°/.test(m.label));
+  const fullWidth = Math.max(0, ...big.filter((m) => (m.crop ?? 1) <= 1.05).map(modeMaxFps));
+  const anyWidth = Math.max(0, ...big.map(modeMaxFps));
+  const fastBig = big.filter((m) => m.fps.some((f) => f >= 50));
+  const crop60 = fastBig.length ? Math.min(...fastBig.map((m) => m.crop ?? 1)) : null;
+  return { maxWidth, fullWidth4k, any4k, maxFps, maxFpsWidth, slowMo, crop4k60, fullWidth, anyWidth, crop60 };
 }
+
+/** A real log curve for colour grading. HLG, S-Cinetone and Cine-D are finished looks; Blackmagic calls its log curve "Film". */
+export const logName = (profiles: string[]): string | null => profiles.find((l) => /log|blackmagic film/i.test(l)) ?? null;
+
+export const focusKind = (c: Camera): 'fixed' | 'manual' | 'auto' => (/^fixed focus/i.test(c.af.system) ? 'fixed' : /^manual focus/i.test(c.af.system) ? 'manual' : 'auto');
+
+/** Weather sealing: true, false, or null where we don't know (makers of cinema cameras rarely say). */
+export const isSealed = (c: Camera): boolean | null => (c.body.sealed || c.waterproof ? true : c.type === 'Cinema' ? null : false);
+
+export const isCinema = (p: Product) => p.kind === 'camera' && p.type === 'Cinema';
+
+/** Cinema bodies without a photo mode can at best save a frame, so they get no photo score. */
+export const takesPhotos = (c: Camera) => c.type !== 'Cinema' || c.photo.eFps > 0 || !!c.photo.mechFps || !!c.stills;
 
 /** Best (lowest) crop available for a given resolution tier + frame rate, or null if unsupported. */
 export function canShoot(p: Product, tier: string, fps: number, includeExt = false): { crop: number; ext: boolean } | null {
@@ -69,6 +92,7 @@ export function canShoot(p: Product, tier: string, fps: number, includeExt = fal
 }
 
 export function resLabel(width: number) {
+  if (width <= 0) return 'No video';
   if (width >= 7600) return '8K';
   if (width >= 4500) return `${(width / 1000).toFixed(1).replace('.0', '')}K`;
   if (width >= 3800) return '4K';
@@ -89,12 +113,19 @@ export interface Scores {
   video: number;
   flight?: number;
   overall: number;
-  /** what the UI shows as bars, in order (last is Overall) */
-  bars: [string, number][];
+  /** what the overall score stands for: cinema cameras are scored on filming only, stills-only bodies on photos only */
+  basis: 'all' | 'film' | 'photo';
+  /** what the UI shows as bars, in order (last is Overall); null = not scored on that */
+  bars: [string, number | null][];
   /** factor groups shown in "How it scores" */
   factors: Record<string, Factor[]>;
 }
 
+/** Rescale weights so they add up to 100%. */
+const share = (fs: Factor[]) => {
+  const sum = fs.reduce((a, f) => a + f.weight, 0);
+  return fs.map((f) => ({ ...f, weight: f.weight / sum }));
+};
 const total = (fs: Factor[]) => Math.round(fs.reduce((a, f) => a + f.score * f.weight, 0) / fs.reduce((a, f) => a + f.weight, 0));
 const mpScore = (mp: number) => clamp(20 + (80 * Math.log2(mp / 12)) / Math.log2(100 / 12));
 const fpsScore = (fps: number) => (fps <= 0 ? 0 : clamp((100 * Math.log(fps)) / Math.log(120)));
@@ -120,43 +151,71 @@ function cameraScores(c: Camera): Scores {
     { label: 'Resolution', score: mpScore(c.sensor.mp), weight: 0.2, detail: `${c.sensor.mp}MP` },
     { label: 'Sensor size', score: SENSOR_SCORE[c.sensor.size], weight: 0.18, detail: c.sensor.size },
     { label: 'Speed', score: clamp(fpsScore(burst) + (c.photo.preCapture ? 6 : 0)), weight: 0.14, detail: burst ? `${burst} fps${c.photo.preCapture ? ' + pre-capture' : ''}` : 'Video-first body' },
-    { label: 'Autofocus', score: c.af.score, weight: 0.16, detail: `${c.af.subjects.length} subject type${c.af.subjects.length > 1 ? 's' : ''}` },
+    { label: 'Autofocus', score: c.af.score, weight: 0.16, detail: focusKind(c) === 'auto' ? `Our rating, ${c.af.subjects.length} subject type${c.af.subjects.length > 1 ? 's' : ''}` : c.af.system },
     { label: 'Stabilization', score: ibis, weight: 0.12, detail: stabText },
     { label: 'Viewfinder', score: vfScore(c.body.vf), weight: 0.1, detail: vfLabel(c.body.vf) },
     {
       label: 'Build',
-      score: (c.body.sealed ? 60 : 15) + (c.body.slots.length > 1 ? 40 : 0),
+      score: (isSealed(c) ? 60 : 15) + (c.body.slots.length > 1 ? 40 : 0),
       weight: 0.1,
-      detail: `${c.body.sealed ? 'Sealed' : 'Not sealed'}, ${c.body.slots.length} slot${c.body.slots.length > 1 ? 's' : ''}`,
+      detail: `${c.waterproof ? 'Waterproof' : isSealed(c) ? 'Sealed' : isSealed(c) == null ? 'Sealing unknown' : 'Not sealed'}, ${c.body.slots.length} slot${c.body.slots.length > 1 ? 's' : ''}`,
     },
   ];
 
   const v = c.video;
   const pipeline = v.intRaw ? 100 : v.maxBit >= 10 && v.chroma === '4:2:2' ? (v.extRaw ? 88 : 80) : v.maxBit >= 10 ? 65 : v.extRaw ? 45 : 32;
-  const fourK = vs.fullWidth4k >= 120 ? 100 : vs.fullWidth4k >= 60 ? 85 : vs.fullWidth4k >= 30 ? 62 : vs.fullWidth4k >= 24 ? 52 : vs.any4k ? 38 : 10;
+  const fourK = vs.fullWidth >= 120 ? 100 : vs.fullWidth >= 60 ? 85 : vs.fullWidth >= 30 ? 62 : vs.fullWidth >= 24 ? 52 : vs.anyWidth ? 38 : 10;
   const video: Factor[] = [
-    { label: 'Max resolution', score: resScore(vs.maxWidth), weight: 0.15, detail: resLabel(vs.maxWidth) },
-    { label: '4K quality', score: clamp(fourK + (vs.any4k > vs.fullWidth4k ? 6 : 0)), weight: 0.2, detail: vs.fullWidth4k ? `Uncropped 4K up to ${vs.fullWidth4k}p` : vs.any4k ? `Cropped 4K up to ${vs.any4k}p` : 'No internal 4K' },
-    { label: 'Codec / RAW', score: pipeline, weight: 0.16, detail: v.intRaw ? 'Internal RAW' : `${v.maxBit}-bit ${v.chroma}${v.extRaw ? ' + external RAW/10-bit' : ''}` },
-    { label: 'Log profile', score: v.log.some((l) => /log/i.test(l)) ? 100 : 20, weight: 0.08, detail: v.log.join(', ') || 'None' },
+    { label: 'Sensor size', score: SENSOR_SCORE[c.sensor.size], weight: 0.2, detail: c.sensor.size },
+    { label: 'Max resolution', score: resScore(vs.maxWidth), weight: 0.12, detail: resLabel(vs.maxWidth) },
+    {
+      label: 'Uncropped 4K',
+      score: clamp(fourK + (vs.anyWidth > vs.fullWidth ? 6 : 0)),
+      weight: 0.16,
+      detail: vs.fullWidth ? `4K or larger at full sensor width, up to ${vs.fullWidth}p` : vs.anyWidth ? `Cropped 4K, up to ${vs.anyWidth}p` : 'No internal 4K',
+    },
+    { label: 'Codec / RAW', score: pipeline, weight: 0.13, detail: v.intRaw ? 'Internal RAW' : `${v.maxBit}-bit ${v.chroma}${v.extRaw ? ' + external RAW/10-bit' : ''}` },
+    { label: 'Log profile', score: logName(v.log) ? 100 : 20, weight: 0.06, detail: v.log.join(', ') || 'None' },
     {
       label: '4K60 crop',
-      score: vs.crop4k60 == null ? 20 : vs.crop4k60 <= 1.05 ? 100 : vs.crop4k60 <= 1.2 ? 80 : 55,
-      weight: 0.09,
-      detail: vs.crop4k60 == null ? 'No 4K60' : vs.crop4k60 <= 1.05 ? 'No crop' : `${vs.crop4k60}× crop`,
+      score: vs.crop60 == null ? 20 : vs.crop60 <= 1.05 ? 100 : vs.crop60 <= 1.2 ? 80 : 55,
+      weight: 0.07,
+      detail: vs.crop60 == null ? 'No 4K60' : vs.crop60 <= 1.05 ? 'No crop' : `${vs.crop60}× crop`,
     },
-    { label: 'Stabilization', score: ibis || 25, weight: 0.09, detail: ibis ? stabText : 'Lens / digital only' },
-    { label: 'Recording time', score: v.unlimited ? 100 : 60, weight: 0.06, detail: v.recLimit },
-    { label: 'Slow motion', score: vs.maxFps >= 240 ? 100 : vs.maxFps >= 180 ? 88 : vs.maxFps >= 120 ? 75 : vs.maxFps >= 60 ? 45 : 25, weight: 0.06, detail: `Up to ${vs.maxFps}p` },
-    { label: 'Open gate', score: v.openGate ? 100 : 40, weight: 0.03, detail: v.openGate ? 'Yes' : 'No' },
-    { label: 'Video AF', score: c.af.video, weight: 0.08, detail: c.af.system },
+    { label: 'Recording time', score: v.unlimited ? 100 : 60, weight: 0.05, detail: v.recLimit },
+    { label: 'Slow motion', score: vs.slowMo >= 240 ? 100 : vs.slowMo >= 180 ? 88 : vs.slowMo >= 120 ? 75 : vs.slowMo >= 60 ? 45 : 25, weight: 0.05, detail: `Up to ${vs.slowMo || vs.maxFps}p` },
+    { label: 'Open gate', score: v.openGate ? 100 : 40, weight: 0.02, detail: v.openGate ? 'Yes' : 'No' },
+    { label: 'Stabilization', score: ibis || 25, weight: 0.07, detail: ibis ? stabText : 'Lens / digital only' },
+    { label: 'Video AF', score: c.af.video, weight: 0.07, detail: focusKind(c) === 'auto' ? `Our rating, ${c.af.system}` : c.af.system },
   ];
 
   const p = total(photo);
+  // Stills-only bodies (Leica M, Hasselblad X2D…): no video score, and overall is the photo score alone.
+  if (!v.modes.length) {
+    const none: Factor[] = [{ label: 'Video', score: 0, weight: 1, detail: 'Stills only: this camera does not record video' }];
+    return { photo: p, video: 0, overall: p, basis: 'photo', bars: [['Photo', p], ['Video', null], ['Overall', p]], factors: { Photo: photo, Video: none } };
+  }
+  // Cinema cameras are scored on filming only. They work on rigs with someone pulling focus, so built-in stabilisation and autofocus are left out.
+  if (c.type === 'Cinema') {
+    const film = share(video.filter((f) => f.label !== 'Stabilization' && f.label !== 'Video AF'));
+    const fv = total(film);
+    const stills = takesPhotos(c);
+    return {
+      photo: stills ? p : 0,
+      video: fv,
+      overall: fv,
+      basis: 'film',
+      bars: [['Photo', stills ? p : null], ['Video', fv], ['Overall', fv]],
+      factors: stills ? { Video: film, Photo: photo } : { Video: film },
+    };
+  }
   const vv = total(video);
   const o = Math.round((p + vv) / 2);
-  return { photo: p, video: vv, overall: o, bars: [['Photo', p], ['Video', vv], ['Overall', o]], factors: { Photo: photo, Video: video } };
+  return { photo: p, video: vv, overall: o, basis: 'all', bars: [['Photo', p], ['Video', vv], ['Overall', o]], factors: { Photo: photo, Video: video } };
 }
+
+/** Lifter drones carry your camera and have none of their own. */
+export const hasCamera = (d: Drone) => d.cameras[0].mp > 0;
 
 const OBSTACLE_SCORE = { 'omni-lidar': 100, omni: 85, forward: 50, downward: 25 } as const;
 
@@ -197,8 +256,9 @@ function droneScores(d: Drone): Scores {
   const p = total(photo);
   const v = total(video);
   const fl = total(flight);
+  if (!hasCamera(d)) return { photo: 0, video: 0, flight: fl, overall: fl, basis: 'all', bars: [['Photo', null], ['Video', null], ['Flight', fl], ['Overall', fl]], factors: { Flight: flight } };
   const o = Math.round(p * 0.3 + v * 0.35 + fl * 0.35);
-  return { photo: p, video: v, flight: fl, overall: o, bars: [['Photo', p], ['Video', v], ['Flight', fl], ['Overall', o]], factors: { Photo: photo, Video: video, Flight: flight } };
+  return { photo: p, video: v, flight: fl, overall: o, basis: 'all', bars: [['Photo', p], ['Video', v], ['Flight', fl], ['Overall', o]], factors: { Photo: photo, Video: video, Flight: flight } };
 }
 
 function gimbalScores(g: Gimbal): Scores {
@@ -233,6 +293,7 @@ function gimbalScores(g: Gimbal): Scores {
     photo: P,
     video: S,
     overall: o,
+    basis: 'all',
     bars: [['Payload', P], ['Battery', B], ['Smart', S], ['Portability', W], ['Overall', o]],
     factors: { Payload: [...payload, ...battery, ...port], Smart: smart },
   };
@@ -246,4 +307,19 @@ export function scoresFor(p: Product): Scores {
     cache.set(p.id, s);
   }
   return s;
+}
+
+/** With a cinema camera in the line-up everyone is compared on filming: an all-round score next to a filming score is not like for like. */
+export const filmingOnly = (items: Product[]) => items.some(isCinema);
+
+/** The headline score of one product, on the same footing as the ones it stands next to. */
+export const headScore = (p: Product, among: Product[] = []) => (filmingOnly([p, ...among]) ? scoresFor(p).video : scoresFor(p).overall);
+
+export const headLabel = (p: Product, among: Product[] = []) => (filmingOnly([p, ...among]) ? 'filming' : 'overall');
+
+/** Score rows for a side-by-side: one value per product, null where a product isn't scored on that. */
+export function compareRows(items: Product[]): [string, (number | null)[]][] {
+  return scoresFor(items[0])
+    .bars.map(([label]): [string, (number | null)[]] => [label, items.map((p) => scoresFor(p).bars.find(([l]) => l === label)?.[1] ?? null)])
+    .filter(([label, vals]) => vals.some((v) => v != null) && !(label === 'Overall' && filmingOnly(items)));
 }

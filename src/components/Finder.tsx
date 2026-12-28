@@ -1,9 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
 import { findGear, tierFor, type Answers, type Goal } from '../lib/finder';
-import { tierIcon, tierLabel } from '../data/kits';
+import { tierLabel } from '../data/kits';
 import { money } from '../lib/specRows';
 import { EASE, gsap, reducedMotion, useGSAP } from '../lib/motion';
 import { go } from './Bits';
+import { Glyph } from './Glyph';
 import { ProductImage } from './ProductImage';
 import { CardBody, CardContainer, CardItem } from './ui/3d-card';
 import { ScoreRoll } from './Bits';
@@ -169,7 +170,7 @@ export function Finder() {
             {qs[step].opts.map((o) => (
               <button key={String(o.v)} className={`fq-opt ${a[qs[step].key] === o.v ? 'on' : ''}`} onClick={() => choose(qs[step], o.v)}>
                 <span className="fq-icon" aria-hidden>
-                  {o.icon}
+                  <Glyph of={o.icon} size={30} />
                 </span>
                 <b>{o.label}</b>
                 {o.sub && <span className="muted small">{o.sub}</span>}
@@ -232,7 +233,7 @@ function Result({ a, picks, restart }: { a: Required<Answers>; picks: ReturnType
           </button>
         )}
         <button className="btn ghost" onClick={() => go(`/kits/${path.track}/${path.tier}`)}>
-          {tierIcon(path.tier)} See the full {tierLabel(path.tier, path.track)} kit
+          See the full {tierLabel(path.tier, path.track)} kit
         </button>
         <button className="link" onClick={restart}>
           Start again

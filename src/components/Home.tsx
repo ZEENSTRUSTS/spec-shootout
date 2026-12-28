@@ -4,10 +4,11 @@ import { TIERS, TRACKS } from '../data/kits';
 import type { Product } from '../data/types';
 import { DESKTOP, EASE, gsap, reducedMotion, ScrollTrigger, SplitText, useGSAP, whenIntroDone } from '../lib/motion';
 import { allSets } from '../lib/photoStore';
-import { scoresFor } from '../lib/scoring';
+import { headLabel, scoresFor } from '../lib/scoring';
 import { money } from '../lib/specRows';
 import { go } from './Bits';
 import { Aperture, setIris } from './Chrome';
+import { Glyph } from './Glyph';
 import { ProductImage } from './ProductImage';
 import BlurText from './ui/BlurText';
 import CircularGallery from './ui/CircularGallery';
@@ -17,7 +18,7 @@ import { searchProducts } from '../lib/search';
 
 const search = (q: string): Product[] => (q.trim() ? searchProducts(products, q) : []);
 
-const SECTION_HERO: Record<Section, string> = { cameras: 'sony-a7iv', action: 'dji-osmo-pocket-3', drones: 'dji-mini-4-pro', gimbals: 'dji-rs-4' };
+const SECTION_HERO: Record<Section, string> = { cameras: 'sony-a7iv', action: 'gopro-hero13', drones: 'dji-mini-4-pro', gimbals: 'dji-rs-4' };
 const QUICK = ['Canon 60D', 'Pocket 4', 'FX3', 'Mini 5 Pro', 'a7 V'];
 const STRIP_A = ['sony-a7v', 'canon-r6iii', 'nikon-z6iii', 'fujifilm-xt5', 'panasonic-gh7', 'sony-fx3', 'canon-r5ii', 'nikon-zr', 'fujifilm-x100vi', 'sony-a1ii', 'canon-c80', 'panasonic-s1ii'];
 const STRIP_B = ['dji-osmo-pocket-4', 'dji-mini-5-pro', 'gopro-hero13', 'insta360-x6', 'dji-mavic-4-pro', 'dji-rs-5', 'dji-osmo-action-6', 'dji-avata-2', 'insta360-ace-pro-2', 'dji-air-3s', 'dji-osmo-mobile-8p', 'gopro-mission-1-pro'];
@@ -96,9 +97,9 @@ export function Home() {
         .from('.vf-hud > *', { autoAlpha: 0, y: -8, duration: 0.6, stagger: 0.06 }, 0.2)
         .from(svg, { scale: 0.6, autoAlpha: 0, rotation: -60, duration: 1.6 }, 0)
         .to(iris, { r: 46, rot: 25, duration: 1.8, ease: 'power3.inOut', onUpdate: () => setIris(svg, R, iris.r, iris.rot) }, 0.1)
-        .from('.hh-eyebrow', { autoAlpha: 0, letterSpacing: '0.5em', duration: 1.2 }, 0.25)
+        .from('.hh-eyebrow', { autoAlpha: 0, letterSpacing: '0.12em', duration: 1.2 }, 0.25)
         .from('.hh-sub', { autoAlpha: 0, y: 18, duration: 0.9 }, 0.75)
-        .fromTo('.home-search', { clipPath: 'inset(0 50% 0 50% round 16px)', autoAlpha: 0 }, { clipPath: 'inset(0 0% 0 0% round 16px)', autoAlpha: 1, duration: 1.1, clearProps: 'clipPath' }, 0.85)
+        .fromTo('.home-search', { clipPath: 'inset(0 50% 0 50%)', autoAlpha: 0 }, { clipPath: 'inset(0 0% 0 0%)', autoAlpha: 1, duration: 1.1, clearProps: 'clipPath' }, 0.85)
         .from('.hs-chips > *', { autoAlpha: 0, y: 10, duration: 0.6, stagger: 0.05 }, 1.15)
         .from('.strip-row', { autoAlpha: 0, y: 40, duration: 1.2, stagger: 0.12 }, 0.9);
       whenIntroDone(() => tl.play());
@@ -214,6 +215,7 @@ export function Home() {
 
   return (
     <section className="home" ref={root} data-bespoke>
+      <div className="home-dark">
       {/* ═════════ HERO ═════════ */}
       <div className="home-hero">
         <div className="vf" aria-hidden>
@@ -230,8 +232,10 @@ export function Home() {
             <span>ISO 800 · ƒ/1.8</span>
           </div>
         </div>
-        <div className="hero-iris" aria-hidden>
-          <Aperture />
+        <div className="iris-well" aria-hidden>
+          <div className="hero-iris">
+            <Aperture />
+          </div>
         </div>
 
         <div className="hh-copy">
@@ -252,7 +256,7 @@ export function Home() {
 
           <div className="home-search">
             <span className="hs-icon" aria-hidden>
-              ⌕
+              <Glyph of="⌕" size={26} />
             </span>
             <input
               ref={input}
@@ -324,6 +328,8 @@ export function Home() {
         <Strip ids={STRIP_B} dir={-1} />
       </div>
 
+      </div>
+
       {/* ═════════ STATS ═════════ */}
       <div className="stats">
         {[
@@ -339,6 +345,26 @@ export function Home() {
             <span className="muted small">{l}</span>
           </div>
         ))}
+      </div>
+
+      {/* ═════════ BROWSE ═════════ */}
+      <h2 className="home-h">Browse the catalogue</h2>
+      <div className="home-sections">
+        {(['cameras', 'action', 'drones', 'gimbals'] as Section[]).map((s) => {
+          const hero = byId(SECTION_HERO[s]);
+          return (
+            <button key={s} className="home-section" data-sec={s} onClick={() => go(`/${s}`)} data-cursor="Browse">
+              <span className="hsec-text">
+                <b>{SECTION_INFO[s].title}</b>
+                <span className="muted small">
+                  {inSection(s).length} models · {brandsIn(s).length} brands
+                </span>
+                <span className="hsec-go">Explore →</span>
+              </span>
+              {hero && <ProductImage product={hero} size="sm" />}
+            </button>
+          );
+        })}
       </div>
 
       {/* ═════════ PINNED SENSOR STORY ═════════ */}
@@ -379,26 +405,6 @@ export function Home() {
       {/* ═════════ THE LINE-UP (curved gallery) ═════════ */}
       <Lineup />
 
-      {/* ═════════ BROWSE ═════════ */}
-      <h2 className="home-h">Browse the catalogue</h2>
-      <div className="home-sections">
-        {(['cameras', 'action', 'drones', 'gimbals'] as Section[]).map((s) => {
-          const hero = byId(SECTION_HERO[s]);
-          return (
-            <button key={s} className="home-section" onClick={() => go(`/${s}`)} data-cursor="Browse">
-              <span className="hsec-text">
-                <b>{SECTION_INFO[s].title}</b>
-                <span className="muted small">
-                  {inSection(s).length} models · {brandsIn(s).length} brands
-                </span>
-                <span className="hsec-go">Explore →</span>
-              </span>
-              {hero && <ProductImage product={hero} size="sm" />}
-            </button>
-          );
-        })}
-      </div>
-
       {/* ═════════ GEAR PATHS RAIL ═════════ */}
       <div className="paths">
         <div className="paths-head">
@@ -415,14 +421,14 @@ export function Home() {
               <button key={t.key} className="pt-card" onClick={() => go(`/kits/${t.key}/beginner`)} data-cursor="Open">
                 <span className="pt-num mono">0{i + 1}</span>
                 <span className="pt-icon" aria-hidden>
-                  {t.icon}
+                  <Glyph of={t.icon} size={44} />
                 </span>
                 <b>{t.label}</b>
                 <span className="muted">{t.blurb}</span>
                 <span className="pt-tiers">
                   {TIERS.map((x) => (
                     <span key={x.key} title={x.label}>
-                      {x.icon}
+                      <Glyph of={x.icon} size={20} />
                     </span>
                   ))}
                 </span>
@@ -504,7 +510,7 @@ function relay(src: string): string {
 }
 
 /**
- * Re-shoot each photo on the site's studio backdrop (the same soft white-to-grey sweep as every product tile),
+ * Re-shoot each photo on the site's studio backdrop (the same white as every product tile),
  * centred with even padding, so the gallery reads as one consistent set instead of mismatched retailer crops.
  */
 function studioShot(src: string): Promise<string> {
@@ -520,14 +526,13 @@ function studioShot(src: string): Promise<string> {
       const ctx = c.getContext('2d')!;
       const g = ctx.createRadialGradient(W * 0.5, H * 0.35, 0, W * 0.5, H * 0.35, Math.hypot(W, H) * 0.55);
       g.addColorStop(0, '#ffffff');
-      g.addColorStop(0.78, '#dfe3e9');
-      g.addColorStop(1, '#d6dbe2');
+      g.addColorStop(1, '#ffffff');
       ctx.fillStyle = g;
       ctx.fillRect(0, 0, W, H);
       const k = Math.min((W * 0.74) / img.naturalWidth, (H * 0.7) / img.naturalHeight);
       const w = img.naturalWidth * k;
       const h = img.naturalHeight * k;
-      ctx.globalCompositeOperation = 'multiply'; // white product backgrounds melt into the sweep
+      ctx.globalCompositeOperation = 'multiply'; // off-white product backgrounds melt into the white
       ctx.drawImage(img, (W - w) / 2, (H - h) / 2 + H * 0.02, w, h);
       c.toBlob((b) => resolve(b ? URL.createObjectURL(b) : src), 'image/jpeg', 0.9);
     };
@@ -589,14 +594,14 @@ function Lineup() {
           itemSize={narrow ? 1.5 : 0.92}
           gap={0.2}
           wave={0.25}
-          borderRadius={0.035}
+          borderRadius={0}
           fadeEdges={0.2}
-          shadow={0.45}
+          shadow={0.2}
           scrollEase={0.07}
           showTitles={false}
           openOnClick={false}
-          textColor="#eceef2"
-          font="600 20px 'Space Grotesk'"
+          textColor="#151516"
+          font="700 20px Archivo"
           onActiveChange={setActive}
           onItemClick={(_, i) => go(`/p/${list[i % list.length].id}`)}
         />
@@ -609,7 +614,7 @@ function Lineup() {
         <b className="lc-name">{p.model}</b>
         <span className="lc-score">
           <ScoreRoll value={scoresFor(p).overall} duration={0.8} />
-          <small>overall</small>
+          <small>{headLabel(p)}</small>
         </span>
         <span className="lc-price">{money(p.price)}</span>
         <span className="lc-open">View specs →</span>

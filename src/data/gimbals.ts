@@ -36,7 +36,7 @@ export const gimbals: Gimbal[] = [
     highlights: ['Lightweight for mirrorless + small lenses', 'Native vertical shooting'],
   }),
   g({
-    id: 'dji-rs-3', brand: 'DJI', model: 'RS 3', year: 2022, price: 549, segment: 'Camera gimbal', cls: 'Camera', verify: true,
+    id: 'dji-rs-3', brand: 'DJI', model: 'RS 3', year: 2022, price: 549, segment: 'Camera gimbal', cls: 'Camera',
     payload: 3, weight: 1300, battery: 12, axes: 3, tracking: 'Ronin Image Transmitter (accessory)', focus: 'Focus motor support',
     screen: '1.8" OLED touch', vertical: 'Vertical via quick-release plate', extras: ['First RS with automated axis locks', 'Bluetooth shutter control', 'Teflon-coated arms'], connectivity: 'Bluetooth',
     highlights: ['Automatic axis locks — fast setup', 'The mid-size RS between Mini and Pro'],
@@ -49,18 +49,18 @@ export const gimbals: Gimbal[] = [
   }),
   g({
     id: 'dji-rs-4', brand: 'DJI', model: 'RS 4', year: 2024, price: 549, segment: 'Camera gimbal', cls: 'Camera',
-    payload: 3, weight: 1500, battery: 12, axes: 3, tracking: 'RS Intelligent Tracking Module (accessory)', focus: 'Focus motor support',
+    payload: 3, weight: 1367, battery: 12, axes: 3, tracking: 'RS Intelligent Tracking Module (accessory)', focus: 'Focus motor support',
     screen: '1.8" OLED touch', vertical: '2nd-gen native vertical', extras: ['Automated axis locks', 'Teflon-coated arms', 'Joystick mode switch'], connectivity: 'Bluetooth',
     highlights: ['Faster balancing, automatic axis locks', '2nd-gen native vertical'],
   }),
   g({
     id: 'dji-rs-4-pro', brand: 'DJI', model: 'RS 4 Pro', year: 2024, price: 869, segment: 'Pro camera gimbal', cls: 'Camera',
-    payload: 4.5, weight: 1670, battery: 13, axes: 3, tracking: 'RS Intelligent Tracking Module / Ronin Image Transmitter', focus: 'LiDAR focusing (LiDAR Range Finder 2)',
+    payload: 4.5, weight: 1617, battery: 13, axes: 3, tracking: 'RS Intelligent Tracking Module / Ronin Image Transmitter', focus: 'LiDAR focusing (LiDAR Range Finder 2)',
     screen: '1.8" OLED touch', vertical: '2nd-gen native vertical', extras: ['Carbon-fibre arms', 'Car mount mode', 'Teflon-coated arms', 'BG70 grip: 29 h'], connectivity: 'Bluetooth, RSA/NATO ports',
     highlights: ['4.5 kg payload for cine lenses', 'Up to 29 h with the BG70 grip'],
   }),
   g({
-    id: 'dji-rs-4-mini', brand: 'DJI', model: 'RS 4 Mini', year: 2025, price: 369, segment: 'Compact camera gimbal', cls: 'Camera', verify: true,
+    id: 'dji-rs-4-mini', brand: 'DJI', model: 'RS 4 Mini', year: 2025, price: 369, segment: 'Compact camera gimbal', cls: 'Camera',
     payload: 2, weight: 890, battery: 13, axes: 3, tracking: 'RS Intelligent Tracking Module (bundled in combo)', focus: 'Bluetooth shutter / zoom',
     screen: '1.4" touch', vertical: 'Native vertical', extras: ['Automatic balancing', 'Detachable tripod'], connectivity: 'Bluetooth',
     highlights: ['Self-balancing compact gimbal', 'Subject tracking without a phone'],
@@ -68,8 +68,8 @@ export const gimbals: Gimbal[] = [
 
   // ───────────── DJI phone gimbals ─────────────
   g({
-    id: 'dji-rs-5', brand: 'DJI', model: 'RS 5', year: 2026, price: 549, segment: 'Camera gimbal', cls: 'Camera', verify: true,
-    payload: 3, weight: 1450, battery: 14, axes: 3, tracking: 'RS Enhanced Intelligent Tracking Module', focus: 'Focus motor support',
+    id: 'dji-rs-5', brand: 'DJI', model: 'RS 5', year: 2026, price: 549, segment: 'Camera gimbal', cls: 'Camera',
+    payload: 3, weight: 1467, battery: 14, axes: 3, tracking: 'RS Enhanced Intelligent Tracking Module', focus: 'Focus motor support',
     screen: '1.8" OLED touch', vertical: 'Native vertical', extras: ['Automated axis locks', 'Teflon-coated arms'], connectivity: 'Bluetooth',
     highlights: ['Newest mid-size RS', 'Improved built-in tracking module'],
   }),
@@ -93,7 +93,7 @@ export const gimbals: Gimbal[] = [
   }),
   g({
     id: 'dji-om-5', brand: 'DJI', model: 'OM 5', year: 2021, price: 159, segment: 'Phone gimbal', cls: 'Phone',
-    payload: 0.29, weight: 290, battery: 6.4, axes: 3, tracking: 'ActiveTrack 4.0 (app)', focus: 'Zoom slider',
+    payload: 0.29, weight: 292, battery: 6.4, axes: 3, tracking: 'ActiveTrack 4.0 (app)', focus: 'Zoom slider',
     screen: 'None', vertical: 'Rotate phone clamp', extras: ['Built-in 215 mm extension rod', 'Magnetic clamp', 'ShotGuides'], connectivity: 'Bluetooth',
     highlights: ['First Osmo with a built-in extension rod', 'Much lighter than OM 4'],
   }),
@@ -105,18 +105,18 @@ export const gimbals: Gimbal[] = [
   }),
   g({
     id: 'dji-osmo-mobile-6', brand: 'DJI', model: 'Osmo Mobile 6', year: 2022, price: 159, segment: 'Phone gimbal', cls: 'Phone',
-    payload: 0.29, weight: 309, battery: 6.4, axes: 3, tracking: 'ActiveTrack 6.0 (app)', focus: 'Side wheel: zoom / focus',
+    payload: 0.29, weight: 305, battery: 6.4, axes: 3, tracking: 'ActiveTrack 6.0 (app)', focus: 'Side wheel: zoom / focus',
     screen: 'Status panel', vertical: 'Rotate phone clamp', extras: ['Built-in 215 mm extension rod', 'Magnetic clamp', 'ShotGuides'], connectivity: 'Bluetooth',
     highlights: ['Built-in extension rod', 'Quick-launch magnetic clamp'],
   }),
   g({
-    id: 'dji-osmo-mobile-7', brand: 'DJI', model: 'Osmo Mobile 7', year: 2024, price: 89, segment: 'Phone gimbal', cls: 'Phone',
+    id: 'dji-osmo-mobile-7', brand: 'DJI', model: 'Osmo Mobile 7', year: 2025, price: 89, segment: 'Phone gimbal', cls: 'Phone',
     payload: 0.3, weight: 300, battery: 10, axes: 3, tracking: 'ActiveTrack 7.0 (app)', focus: 'Zoom via app',
     screen: 'None', vertical: 'Rotate phone clamp', extras: ['Built-in tripod', 'Magnetic clamp'], connectivity: 'Bluetooth',
     highlights: ['Cheapest DJI phone gimbal', '10 h battery'],
   }),
   g({
-    id: 'dji-osmo-mobile-7p', brand: 'DJI', model: 'Osmo Mobile 7P', year: 2024, price: 149, segment: 'Phone gimbal', cls: 'Phone',
+    id: 'dji-osmo-mobile-7p', brand: 'DJI', model: 'Osmo Mobile 7P', year: 2025, price: 149, segment: 'Phone gimbal', cls: 'Phone',
     payload: 0.3, weight: 368, battery: 10, axes: 3, tracking: 'Multifunctional tracker module (works with any camera app)', focus: 'Side wheel',
     screen: 'Status panel', vertical: 'Rotate phone clamp', extras: ['Built-in extension rod + tripod', 'Fill light on tracker', 'DJI Mic receiver support'], connectivity: 'Bluetooth',
     highlights: ['Tracking module works with the native camera app', 'Fill light + mic receiver'],
@@ -196,20 +196,20 @@ export const gimbals: Gimbal[] = [
     highlights: ['21-hour battery', 'Fill light + mic built in'],
   }),
   g({
-    id: 'zhiyun-smooth-5s-ai', brand: 'Zhiyun', model: 'Smooth 5S AI', year: 2025, price: 169, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.3, weight: 375, battery: 20, axes: 3, tracking: 'AI tracker module (works with native camera app)', focus: 'Focus / zoom wheel',
-    screen: 'None', vertical: 'Rotate phone clamp', extras: ['Magnetic AI tracker', 'Built-in fill light', 'Pro-style control panel'], connectivity: 'Bluetooth',
+    id: 'zhiyun-smooth-5s-ai', brand: 'Zhiyun', model: 'Smooth 5S AI', year: 2024, price: 169, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.3, weight: 625, battery: 26, axes: 3, tracking: 'AI tracker module in the Combo and Pro kits (works with native camera app)', focus: 'Focus / zoom wheel',
+    screen: 'None', vertical: 'Rotate phone clamp', extras: ['Built-in fill light', 'Pro-style control panel'], connectivity: 'Bluetooth',
     highlights: ['AI tracking without the app', 'Fill light + pro controls'],
   }),
   g({
-    id: 'dji-osmo-mobile-8', brand: 'DJI', model: 'Osmo Mobile 8', year: 2025, price: 149, segment: 'Phone gimbal', cls: 'Phone', verify: true,
+    id: 'dji-osmo-mobile-8', brand: 'DJI', model: 'Osmo Mobile 8', year: 2025, price: 149, segment: 'Phone gimbal', cls: 'Phone',
     payload: 0.3, weight: 370, battery: 10, axes: 3, tracking: 'ActiveTrack 7.0 + multifunctional tracker module', focus: 'Side wheel',
     screen: 'Status panel', vertical: 'Rotate phone clamp', extras: ['360° infinite pan', 'Built-in extension rod + tripod', 'Charges your phone'], connectivity: 'Bluetooth',
     highlights: ['360° pan tracking', '10-hour battery'],
   }),
   g({
-    id: 'dji-osmo-mobile-8p', brand: 'DJI', model: 'Osmo Mobile 8P', year: 2026, price: 179, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.3, weight: 370, battery: 10, axes: 3, tracking: 'Multifunctional tracker module (works with native camera app)', focus: 'Side wheel',
+    id: 'dji-osmo-mobile-8p', brand: 'DJI', model: 'Osmo Mobile 8P', year: 2026, price: 179, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.3, weight: 386, battery: 10, axes: 3, tracking: 'Multifunctional tracker module (works with native camera app)', focus: 'Side wheel',
     screen: 'Detachable touchscreen remote', vertical: 'Rotate phone clamp', extras: ['Detachable remote with screen', 'Built-in extension rod + tripod'], connectivity: 'Bluetooth',
     highlights: ['Detachable touchscreen remote', 'Tracking without the app'],
   }),
@@ -232,9 +232,9 @@ export const gimbals: Gimbal[] = [
     highlights: ['21-hour battery', 'Sling-grip ergonomics'],
   }),
   g({
-    id: 'zhiyun-crane-4', brand: 'Zhiyun', model: 'Crane 4', year: 2024, price: 599, segment: 'Pro camera gimbal', cls: 'Camera', verify: true,
-    payload: 6, weight: 1700, battery: 11, axes: 3, tracking: 'Via app / tracker', focus: 'Built-in follow-focus wheel',
-    screen: '1.3" touch', vertical: 'Quick vertical mode', extras: ['Built-in fill light', 'Sling handle', 'Auto-locking axes'], connectivity: 'Bluetooth',
+    id: 'zhiyun-crane-4', brand: 'Zhiyun', model: 'Crane 4', year: 2023, price: 599, segment: 'Pro camera gimbal', cls: 'Camera',
+    payload: 4.5, weight: 1673, battery: 12, axes: 3, tracking: 'Via app / tracker', focus: 'Built-in follow-focus wheel',
+    screen: '1.22" touch', vertical: 'Quick vertical mode', extras: ['Built-in fill light', 'Sling grip (Combo kit)', 'Auto-locking axes'], connectivity: 'Bluetooth',
     highlights: ['Big payload for cine setups', 'Follow-focus wheel built in'],
   }),
   g({
@@ -252,15 +252,15 @@ export const gimbals: Gimbal[] = [
 
   // ───────────── Moza ─────────────
   g({
-    id: 'zhiyun-weebill-5', brand: 'Zhiyun', model: 'Weebill 5', year: 2025, price: 449, segment: 'Camera gimbal', cls: 'Camera', verify: true,
-    payload: 3, weight: 1300, battery: 20, axes: 3, tracking: 'Via app / tracker module', focus: 'Follow-focus wheel',
-    screen: 'Touchscreen', vertical: 'Quick vertical mode', extras: ['Built-in fill light', 'Sling grip'], connectivity: 'Bluetooth',
-    highlights: ['Newest Weebill sling-style gimbal', 'Long battery'],
+    id: 'zhiyun-weebill-5', brand: 'Zhiyun', model: 'Weebill 5', year: 2026, price: 429, segment: 'Camera gimbal', cls: 'Camera',
+    payload: 3, weight: 1080, battery: 9, axes: 3, tracking: 'AI tracker module (Combo kit)', focus: 'Follow-focus wheel',
+    screen: '1.8" touch', vertical: 'Quick vertical mode', extras: ['Built-in fill light', 'Sling grip'], connectivity: 'Bluetooth',
+    highlights: ['Newest Weebill sling-style gimbal', 'Built-in handle doubles as an extension pole'],
   }),
   g({
-    id: 'zhiyun-smooth-q5-ultra', brand: 'Zhiyun', model: 'Smooth-Q5 Ultra', year: 2025, price: 129, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.3, weight: 300, battery: 10, axes: 3, tracking: 'AI tracking module', focus: 'Zoom via app',
-    screen: 'None', vertical: 'Rotate phone clamp', extras: ['Built-in fill light', 'Extension rod'], connectivity: 'Bluetooth',
+    id: 'zhiyun-smooth-q5-ultra', brand: 'Zhiyun', model: 'Smooth-Q5 Ultra', year: 2025, price: 99, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.3, weight: 390, battery: 13.5, axes: 3, tracking: 'AI tracking module (Combo kit)', focus: 'Zoom via app',
+    screen: 'None', vertical: 'Rotate phone clamp', extras: ['Built-in fill light', '215 mm extension rod'], connectivity: 'Bluetooth',
     highlights: ['Compact AI-tracking phone gimbal'],
   }),
   g({
@@ -328,29 +328,29 @@ export const gimbals: Gimbal[] = [
     highlights: ['AI tracker with its own screen', 'Holds heavy phones with lenses'],
   }),
   g({
-    id: 'hohem-isteady-v3', brand: 'Hohem', model: 'iSteady V3', year: 2024, price: 99, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.3, weight: 335, battery: 8, axes: 3, tracking: 'AI tracker module (works with any camera app)', focus: 'Zoom via app',
+    id: 'hohem-isteady-v3', brand: 'Hohem', model: 'iSteady V3', year: 2024, price: 129, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.3, weight: 420, battery: 13, axes: 3, tracking: 'AI tracker module (works with any camera app)', focus: 'Zoom via app',
     screen: 'None', vertical: 'Rotate phone clamp', extras: ['Fill light on tracker', 'Built-in extension rod + tripod'], connectivity: 'Bluetooth',
     highlights: ['AI tracking at a budget price'],
   }),
 
   // ───────────── Insta360 ─────────────
   g({
-    id: 'hohem-isteady-m7', brand: 'Hohem', model: 'iSteady M7', year: 2025, price: 189, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.5, weight: 400, battery: 8, axes: 3, tracking: 'Magnetic AI tracker with screen', focus: 'Zoom via app',
-    screen: 'Tracker preview screen', vertical: 'Rotate phone clamp', extras: ['Strong motors for big phones + lens kits', 'Magnetic fill light'], connectivity: 'Bluetooth',
+    id: 'hohem-isteady-m7', brand: 'Hohem', model: 'iSteady M7', year: 2025, price: 299, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.5, weight: 629, battery: 12, axes: 3, tracking: 'Magnetic AI tracker with screen', focus: 'Zoom via app',
+    screen: '1.4" detachable touchscreen remote', vertical: 'Rotate phone clamp', extras: ['Strong motors for big phones + lens kits', 'Magnetic fill light'], connectivity: 'Bluetooth',
     highlights: ['Carries the heaviest phones', 'AI tracker with its own screen'],
   }),
   g({
-    id: 'hohem-isteady-v3-ultra', brand: 'Hohem', model: 'iSteady V3 Ultra', year: 2025, price: 129, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.3, weight: 340, battery: 8, axes: 3, tracking: 'AI tracker module (works with any camera app)', focus: 'Zoom via app',
-    screen: 'Tracker preview screen', vertical: 'Rotate phone clamp', extras: ['Fill light', 'Built-in extension rod + tripod'], connectivity: 'Bluetooth',
+    id: 'hohem-isteady-v3-ultra', brand: 'Hohem', model: 'iSteady V3 Ultra', year: 2025, price: 169, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.4, weight: 428, battery: 9, axes: 3, tracking: 'AI tracker module (works with any camera app)', focus: 'Zoom via app',
+    screen: '1.22" detachable touchscreen remote', vertical: 'Rotate phone clamp', extras: ['Fill light', 'Built-in extension rod + tripod'], connectivity: 'Bluetooth',
     highlights: ['V3 with an upgraded tracker'],
   }),
   g({
-    id: 'hohem-isteady-mt3-pro', brand: 'Hohem', model: 'iSteady MT3 Pro', year: 2025, price: 279, segment: 'Compact camera gimbal', cls: 'Camera', verify: true,
-    payload: 1.8, weight: 800, battery: 10, axes: 3, tracking: 'AI vision tracker (no app)', focus: 'Shutter / zoom control',
-    screen: 'Touchscreen', vertical: 'Quick vertical switch', extras: ['Built-in fill light', 'Works with phones and mirrorless'], connectivity: 'Bluetooth',
+    id: 'hohem-isteady-mt3-pro', brand: 'Hohem', model: 'iSteady MT3 Pro', year: 2025, price: 449, segment: 'Compact camera gimbal', cls: 'Camera',
+    payload: 2.5, weight: 1070, battery: 20, axes: 3, tracking: 'AI vision tracker (no app)', focus: 'Shutter / zoom control',
+    screen: '1.4" detachable touchscreen remote', vertical: 'Quick vertical switch', extras: ['Built-in fill light', 'Works with phones and mirrorless'], connectivity: 'Bluetooth',
     highlights: ['AI tracking for small cameras', 'Budget alternative to RS Mini'],
   }),
   g({
@@ -361,14 +361,14 @@ export const gimbals: Gimbal[] = [
   }),
   g({
     id: 'insta360-flow-pro', brand: 'Insta360', model: 'Flow Pro', year: 2024, price: 169, segment: 'Phone gimbal', cls: 'Phone',
-    payload: 0.3, weight: 369, battery: 12, axes: 3, tracking: 'Apple DockKit (any camera app) + 360° pan tracking', focus: 'Zoom wheel',
-    screen: 'None', vertical: 'Rotate phone clamp', extras: ['360° infinite pan', 'Built-in selfie stick + tripod'], connectivity: 'Bluetooth',
+    payload: 0.3, weight: 366, battery: 10, axes: 3, tracking: 'Apple DockKit (any camera app) + 360° pan tracking', focus: 'Zoom wheel',
+    screen: 'None', vertical: 'Rotate phone clamp', extras: ['360° infinite pan', 'Built-in selfie stick + tripod'], connectivity: 'Bluetooth, NFC',
     highlights: ['Tracks in the native iPhone camera app', 'Infinite 360° pan'],
   }),
   g({
-    id: 'insta360-flow-2-pro', brand: 'Insta360', model: 'Flow 2 Pro', year: 2025, price: 169, segment: 'Phone gimbal', cls: 'Phone', verify: true,
-    payload: 0.3, weight: 351, battery: 10, axes: 3, tracking: 'Apple DockKit + AI tracking (works with Android apps too)', focus: 'Zoom wheel',
-    screen: 'None', vertical: 'Rotate phone clamp', extras: ['360° infinite pan', 'Magnetic quick-release clamp', 'Built-in selfie stick + tripod'], connectivity: 'Bluetooth',
+    id: 'insta360-flow-2-pro', brand: 'Insta360', model: 'Flow 2 Pro', year: 2025, price: 169, segment: 'Phone gimbal', cls: 'Phone',
+    payload: 0.3, weight: 357, battery: 10, axes: 3, tracking: 'Apple DockKit + AI tracking (works with Android apps too)', focus: 'Zoom wheel',
+    screen: 'None', vertical: 'Rotate phone clamp', extras: ['360° infinite pan', 'Magnetic quick-release clamp', 'Built-in selfie stick + tripod'], connectivity: 'Bluetooth, NFC',
     highlights: ['Native-camera tracking on iPhone and Android', 'Magnetic clamp'],
   }),
 ];

@@ -38,7 +38,7 @@ export const CAT_COLOR: Record<string, string> = {
   Payload: 'var(--c-photo)',
   Battery: 'var(--c-flight)',
   Smart: 'var(--c-video)',
-  Portability: '#a78bfa',
+  Portability: '#6d4a86',
 };
 
 export const scoreRows = (p: Product) => scoresFor(p).bars;
@@ -74,15 +74,15 @@ export function CountUp({ value, ms }: { value: number; ms?: number }) {
   return <>{useCountUp(value, ms)}</>;
 }
 
-export function Bar({ label, value, color, compact, delay = 0 }: { label: string; value: number; color?: string; compact?: boolean; delay?: number }) {
+export function Bar({ label, value, color, compact, delay = 0 }: { label: string; value: number | null; color?: string; compact?: boolean; delay?: number }) {
   return (
     <div className={`bar ${compact ? 'bar-compact' : ''}`}>
       <span className="bar-label">{label}</span>
       <div className="bar-track">
-        <div className="bar-fill" style={{ width: `${value}%`, background: color ?? CAT_COLOR[label], animationDelay: `${delay}ms` }} />
+        {value != null && <div className="bar-fill" style={{ width: `${value}%`, background: color ?? CAT_COLOR[label], animationDelay: `${delay}ms` }} />}
       </div>
       <span className="bar-val">
-        <CountUp value={value} ms={800 + delay} />
+        {value == null ? <span title="Not scored">—</span> : <CountUp value={value} ms={800 + delay} />}
       </span>
     </div>
   );
@@ -103,11 +103,11 @@ export function ScoreRoll({ value, suffix, duration = 1.1, delay = 0 }: { value:
   return <RollCount to={value} mode="roll" duration={duration} delay={delay} suffix={suffix} className="score-roll" />;
 }
 
-export function ScoreRing({ value, size = 96, label = 'overall' }: { value: number; size?: number; label?: string }) {
+export function ScoreRing({ value, label = 'overall' }: { value: number; label?: string }) {
   const v = useCountUp(value, 1100);
   return (
-    <div className="ring" style={{ ['--v' as string]: v, width: size, height: size }}>
-      <span style={{ fontSize: size * 0.31 }}>
+    <div className="ring" style={{ ['--v' as string]: v }}>
+      <span>
         <ScoreRoll value={value} />
       </span>
       <small>{label}</small>
@@ -219,7 +219,7 @@ export function FrameRateMatrix({ product }: { product: Filmable }) {
 }
 
 /** Flat list: one line per resolution × frame rate. */
-export function FormatList({ product, sensorAspect, cropFactor }: { product: Filmable; sensorAspect: number; cropFactor: number }) {
+export function FormatList({ product, sensorAspect, cropFactor }: { product: Filmable; sensorAspect: number; cropFactor: number | null }) {
   const lines = product.video.modes
     .flatMap((m) => m.fps.map((f) => ({ m, f })))
     .sort((a, b) => modeWidth(b.m) - modeWidth(a.m) || a.f - b.f || (a.m.crop ?? 1) - (b.m.crop ?? 1));
@@ -233,7 +233,7 @@ export function FormatList({ product, sensorAspect, cropFactor }: { product: Fil
             <th>Resolution</th>
             <th>Frame rate</th>
             {isCam ? <th>Crop</th> : <th>Camera</th>}
-            {isCam && <th>FF-equiv.</th>}
+            {isCam && cropFactor && <th>FF-equiv.</th>}
             <th>Quality</th>
             <th>Notes</th>
           </tr>
@@ -262,7 +262,7 @@ export function FormatList({ product, sensorAspect, cropFactor }: { product: Fil
                 ) : (
                   <td>{m.camera}</td>
                 )}
-                {isCam && <td className="mono">{(cropFactor * crop).toFixed(2)}×</td>}
+                {isCam && cropFactor && <td className="mono">{(cropFactor * crop).toFixed(2)}×</td>}
                 <td>
                   <span className={`q ${m.raw ? 'q-raw' : (m.bit ?? 8) >= 10 ? 'q-10' : 'q-8'}`}>{modeQuality(m)}</span>
                   {m.ext && <span className="q q-ext">External</span>}

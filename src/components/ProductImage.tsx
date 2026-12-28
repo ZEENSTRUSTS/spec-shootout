@@ -21,6 +21,8 @@ export const creditFor = (id: string): PhotoSet | undefined => allSets()[id];
 /**
  * Product photo. Hovering cycles through every angle (front, side, back…) like a retailer gallery.
  * `index` lets a parent (detail gallery) pick the angle.
+ * Photos come from other sites, so any of them can be slow or gone: the last loaded angle stays up until
+ * the next one is ready, a broken photo hands over to the next, and the drawing covers a long wait.
  */
 export function ProductImage({ product, size = 'md', index, cycle = true }: { product: Product; size?: 'sm' | 'md' | 'lg'; index?: number; cycle?: boolean }) {
   usePhotoSets();
@@ -29,8 +31,19 @@ export function ProductImage({ product, size = 'md', index, cycle = true }: { pr
   const [hover, setHover] = useState(false);
   const [warm, setWarm] = useState(false); // load extra angles only once someone hovers
   const [broken, setBroken] = useState<Record<string, true>>({});
+  const [loaded, setLoaded] = useState<Record<string, true>>({});
+  const [last, setLast] = useState<string>(); // most recent photo that was actually on screen
   const ok = files.map((f) => (broken[f] ? null : f));
-  const shown = index ?? i;
+  const lead = ok.findIndex(Boolean);
+  const want = index ?? i;
+  const shown = ok[want] ? want : lead;
+  const ready = files.some((f) => loaded[f] && !broken[f]);
+  const target = files[shown];
+  const on = target && loaded[target] ? target : last && files.includes(last) && !broken[last] ? last : target;
+
+  useEffect(() => {
+    if (target && loaded[target]) setLast(target);
+  }, [target, loaded]);
 
   useEffect(() => {
     if (!hover || !cycle || files.length < 2) {
@@ -42,12 +55,8 @@ export function ProductImage({ product, size = 'md', index, cycle = true }: { pr
     return () => clearInterval(t);
   }, [hover, cycle, files.length]);
 
-  if (!ok.some(Boolean))
-    return (
-      <div className={`pimg pimg-${size}`}>
-        {product.kind === 'camera' ? <CameraArt c={product} /> : product.kind === 'drone' ? <DroneArt d={product} /> : <GimbalArt phone={product.cls === 'Phone'} label={product.short} brand={product.brand} />}
-      </div>
-    );
+  const art = product.kind === 'camera' ? <CameraArt c={product} /> : product.kind === 'drone' ? <DroneArt d={product} /> : <GimbalArt phone={product.cls === 'Phone'} label={product.short} brand={product.brand} />;
+  if (lead < 0) return <div className={`pimg pimg-${size}`}>{art}</div>;
 
   return (
     <div
@@ -58,15 +67,17 @@ export function ProductImage({ product, size = 'md', index, cycle = true }: { pr
       }}
       onMouseLeave={() => setHover(false)}
     >
+      {!ready && <div className="pimg-wait" aria-hidden>{art}</div>}
       {ok.map((f, k) =>
-        f && (k === 0 || warm || index != null) ? (
+        f && (k === shown || k === lead || loaded[f] || (ready && (warm || index != null))) ? (
           <img referrerPolicy="no-referrer"
             key={f}
             src={f}
             alt={`${product.brand} ${product.model}${k ? ` — view ${k + 1}` : ''}`}
-            className={k === shown ? 'on' : ''}
-            loading={k === 0 ? 'lazy' : 'eager'}
+            className={f === on ? 'on' : ''}
+            loading={k === lead ? 'lazy' : 'eager'}
             decoding="async"
+            onLoad={() => setLoaded((l) => (l[f] ? l : { ...l, [f]: true }))}
             onError={() => setBroken((b) => ({ ...b, [f]: true }))}
           />
         ) : null,
@@ -74,7 +85,7 @@ export function ProductImage({ product, size = 'md', index, cycle = true }: { pr
       {files.length > 1 && size !== 'sm' && (
         <div className="pimg-dots" aria-hidden>
           {files.map((f, k) => (
-            <span key={f} className={k === shown ? 'on' : ''} />
+            <span key={f} className={k === shown ? 'on' : ''} hidden={!!broken[f]} />
           ))}
         </div>
       )}

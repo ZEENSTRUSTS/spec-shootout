@@ -1958,237 +1958,217 @@
  },
  "canon-5div": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/40335aa32aa7433083d4de6f26a402d2.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2016/11/dslr849_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr849.html"
  },
  "canon-r5": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/8f316b6c52704859b5afba281a1837c5.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2021/07/dslr894_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr894.html"
  },
  "canon-r5ii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/7acc4124877740d9ab9b0df666e9920e.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2025/12/dslr910_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr910.html"
  },
  "canon-r6": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/67e1c2b6435a4a7292c0b1fe0a2e02dc.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2021/10/dslr895_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr895.html"
  },
  "canon-m50": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/6382bc0af2d04ea29119a5fc1d44d58a.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874-2_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2019/03/dslr874_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr874.html"
  },
  "nikon-d7000": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/f27fb43dda644c5bb2b431de5777b48a.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d7000_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d7000_review"
  },
  "nikon-d750": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/6b92ab171cfc403eaa2c91cc188e649f.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d750_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d750_review"
  },
  "nikon-d850": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/0c80b1b6415f4ab4b8e49e4b13a14e52.png"
+   "https://imaging.nikon.com/imaging/lineup/dslr/d850/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/dslr/d850/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/dslr/d850/"
  },
  "nikon-z5": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e97e24518c4b4f7caa4e93d0fe0d450e.png"
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_5/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_5/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_5/"
  },
  "nikon-z6": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/661f954891bd49e0afb74d97220308e7.png"
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_6/"
  },
  "nikon-z6iii": {
   "files": [
-   "https://www.dpreview.com/wp-content/uploads/2019/01/a854777ca1d44d4c8956aa4c2b215fcd.png"
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z6_3/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z6_3/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z6_3/"
  },
  "nikon-z7": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/c5855b93d95c45a69820af5bc3e8301a.png"
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_7/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_7/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_7/"
  },
  "nikon-z9": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/7d2c13cfb36646d9ba7551176502c1ff.png"
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_9/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_9/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_9/"
  },
  "nikon-zfc": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/7c71063f8bb24b08b2b6ee9a99db052b.png"
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_fc/img/product_01_01.jpg",
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z_fc/img/product_01_02.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_fc/"
  },
  "fujifilm-xt30": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/a7eb01ed1b974e57816a54ef60a9b7fc.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2019/02/X-T30_480x480.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-t30/"
  },
  "fujifilm-gfx100s": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/cb852acf9dec43f2a148e0584c91ad58.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2021/01/gfx100s_thum_egsv.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/gfx100s/"
  },
  "fujifilm-xh2s": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/5356ab48d0154026b76e96158a35949e.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2022/05/sgew_x-h2s_thum-1.png"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-h2s/"
  },
  "panasonic-gh4": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/913fa2a87df04a82945f8d2c7df263cd.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_dmc_gh4_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_dmc_gh4_review"
  },
  "panasonic-s5": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/fca416441f634cdb809058151db1ad7b.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_s5_01.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_s5_review"
  },
  "panasonic-s1r": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/4fc77fc4d8474d40a0651f91a8c31bf4.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_s1r_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_s1r_review"
  },
  "sony-a7s": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/67270964b1f7402b97502722fe331f7a.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a7s_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a7s_review"
  },
  "sony-a7iii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/a74828e46925495989e49bb98938432e.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a7_iii_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a7_iii_review"
  },
  "sony-a7riv": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/7ead71acd0934c87b2a6a8f9496ba19d.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a7r_iv_official.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a7r_iv_review"
  },
  "sony-a7iv": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/4b88558691904ec5b1c4ae049bbedb73.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a7_iv_review_01.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a7_iv_review"
  },
  "sony-a1": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/0520313482f541178ce2cd6382f08129.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a1_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a1_review"
  },
  "sony-rx100vii": {
   "files": [
-   "https://www.dpreview.com/wp-content/uploads/2019/01/baa4778c07ae4924aacaeb416cae0f9d.png"
+   "https://cdn.mos.cms.futurecdn.net/gZTQBMjsvLnUiAvKBsJRRR-2560-80.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/sony-rx100-mark-vii-review"
  },
  "dji-mini-2": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/7d5ab84bf4d1409cbcf353762709bd3d.png"
+   "https://cdn.mos.cms.futurecdn.net/NJP2Cw6ptAWUC4CqQ32JtB-1200-80.jpg",
+   "https://cdn.mos.cms.futurecdn.net/XiBk4kk7Hhz2546oiMyTvm-1200-80.jpg",
+   "https://cdn.mos.cms.futurecdn.net/vjxKptqhQEAxdG7Simnpo-1200-80.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/uk/reviews/dji-mini-2-review"
  },
  "canon-c300": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/canon_3795c002_cinema_eos_c300_mark_1557488.jpg",
-   "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/canon_3795c002_cinema_eos_c300_mark_1587386883_1557488.jpg"
+   "https://photorumors.com/wp-content/uploads/2011/11/Canon-EOS-C300-cinema-camera1.jpeg",
+   "https://photorumors.com/wp-content/uploads/2011/11/Canon-EOS-C300-Digital-Cinema-Camera.jpeg"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/product/1557488-REG/canon_3795c002_cinema_eos_c300_mark.html",
-  "title": "Holiday Headstart"
+  "source": "Photo Rumors",
+  "page": "https://photorumors.com/2011/11/03/canon-eos-c300-cinema-camera-announced/"
  },
  "canon-c100": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/canon_7428b002_eos_c100_cinema_eos_1040919.jpg",
-   "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/canon_7428b002_eos_c100_cinema_eos_1396428395_1040919.jpg"
+   "https://www.provideocoalition.com/wp-content/uploads/canonC100_01.jpg"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/product/803572039-USE/canon_7428b002_eos_c100_cinema_eos.html",
-  "title": "Holiday Headstart"
+  "source": "ProVideo Coalition",
+  "page": "https://www.provideocoalition.com/?s=canon+c100"
  },
  "canon-c400": {
   "files": [
@@ -2208,12 +2188,10 @@
  },
  "sony-a6500": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/sony_ilce6500_b_alpha_a6500_mirrorless_digital_1289585.jpg",
-   "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/sony_ilce6500_b_alpha_a6500_mirrorless_digital_1475749300_1289585.jpg"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a6500_review.jpg"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/product/803478782-USE/sony_ilce6500_b_alpha_a6500_mirrorless_digital.html",
-  "title": "Holiday Headstart"
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a6500_review"
  },
  "dji-phantom-4-pro-v2": {
   "files": [
@@ -2376,42 +2354,35 @@
  },
  "sony-fx6": {
   "files": [
-   "https://pro.sony/s3/2020/10/31161239/FX6_Without-Netflix.png"
+   "https://cdn.mos.cms.futurecdn.net/LTgX5nBeM3yixAzscwzM4U-2520-80.jpg"
   ],
-  "source": "Sony",
-  "page": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6",
-  "title": "ILME-FX6"
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/sony-fx6-review"
  },
  "sony-fx9": {
   "files": [
-   "https://pro.sony/s3/2019/08/31160014/FX9-Hero-banner_without-Netflix.png"
+   "https://cdn.mos.cms.futurecdn.net/TWWrjUYUkBKqQRUETcy6EX-2560-80.jpg"
   ],
-  "source": "Sony",
-  "page": "https://pro.sony/ue_US/products/handheld-camcorders/pxw-fx9",
-  "title": "PXW-FX9"
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/sony-fx9-review"
  },
  "dji-mavic-4-pro": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/dji_cp_ma_00000847_01_mavic_4_pro_drone_1886937.jpg"
+   "https://www-cdn.djiits.com/cms/uploads/979ab68fd602bd3440fc4fb12f3ea38e@374*374.png"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/search",
-  "title": "Holiday Headstart"
+  "source": "DJI",
+  "page": "https://www.dji.com/mavic-4-pro"
  },
  "dji-mini-5-pro": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/dji_cp_ma_00000895_01_mini_5_pro_drone_1916806.jpg",
-   "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/dji_cp_ma_00000895_01_mini_5_pro_drone_1764846649_1916806.jpg"
+   "https://www-cdn.djiits.com/cms/uploads/3462d29fa23cf5d29fce9171fb2b6b9d@374*374.png"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/product/1916806-REG/dji_cp_ma_00000895_01_mini_5_pro_drone.html",
-  "title": "Holiday Headstart"
+  "source": "DJI",
+  "page": "https://www.dji.com/mini-5-pro"
  },
  "zhiyun-crane-3s": {
   "files": [
-   "https://static.bhphoto.com/images/images750x750/1668768388_1736864.jpg",
-   "https://www.bhphotovideo.com/images/fb/zhiyun_tech_crane_3_s_crane_3s_handheld_stabilizer_1554049.jpg",
-   "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/zhiyun_tech_crane_3_s_crane_3s_handheld_stabilizer_1584603943_1554049.jpg"
+   "https://static.bhphoto.com/images/images750x750/1668768388_1736864.jpg"
   ],
   "source": "B&H Photo Video",
   "page": "https://www.bhphotovideo.com/c/product/1554049-REG/zhiyun_tech_crane_3_s_crane_3s_handheld_stabilizer.html",
@@ -2419,12 +2390,10 @@
  },
  "zhiyun-smooth-5s": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/zhiyun_c030123abr1_smooth_5s_ai_3_axis_1839151.jpg",
-   "https://www.bhphotovideo.com/cdn-cgi/image/fit=scale-down,width=500,quality=95/https://www.bhphotovideo.com/images/images500x500/zhiyun_c030123abr1_smooth_5s_ai_3_axis_1720690206_1839151.jpg"
+   "https://cdn.mos.cms.futurecdn.net/nHCQ8bXYSoWwRHyEYocyxK.jpg"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/product/1839151-REG/zhiyun_c030123abr1_smooth_5s_ai_3_axis.html",
-  "title": "Holiday Headstart"
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/zhiyun-smooth-5s-review"
  },
  "dji-phantom-3-standard": {
   "files": [
@@ -2653,13 +2622,10 @@
  },
  "dji-osmo-mobile-2": {
   "files": [
-   "https://www.bhphotovideo.com/images/fb/dji_cp_zm_00000064_02_osmo_mobile_2_smartphone_1383438.jpg",
-   "https://static.bhphoto.com/images/multiple_images/images750x750/1515329124_IMG_925167.jpg",
-   "https://static.bhphoto.com/images/multiple_images/images500x500/1515329124_IMG_925168.jpg"
+   "https://dronedj.com/wp-content/uploads/sites/2/2018/02/osmo-mobile-2-0.jpg"
   ],
-  "source": "B&H Photo Video",
-  "page": "https://www.bhphotovideo.com/c/search",
-  "title": "Holiday Headstart"
+  "source": "DroneDJ",
+  "page": "https://dronedj.com/2018/02/06/dji-osmo-mobile-2-review/"
  },
  "hohem-isteady-m6": {
   "files": [
@@ -2832,12 +2798,10 @@
  },
  "feiyutech-vimble-3": {
   "files": [
-   "https://cdn.feiyu-tech.com/Index/vimble-3/images/head-2.png",
-   "https://cdn.feiyu-tech.com/Index/vimble-3/images/head-1.png"
+   "https://www.provideocoalition.com/wp-content/uploads/vimble3_002.jpg"
   ],
-  "source": "FeiyuTech",
-  "page": "https://www.feiyu-tech.com/vimble-3/",
-  "title": ""
+  "source": "ProVideo Coalition",
+  "page": "https://www.provideocoalition.com/vimble-3-gimbal-promises-professional-image-stabilization/"
  },
  "insta360-flow": {
   "files": [
@@ -2869,515 +2833,473 @@
  },
  "canon-550d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/bcc742cb473e4bd08d3f5487788a3160.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr804_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr804.html"
  },
  "fujifilm-xe3": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/1ad4690aea364d79a473d0ed7c99ac79.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2017/09/7_thum_x-e3.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-e3/"
  },
  "canon-4000d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/83e9b732be144cec83d089f6aa299369.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/canon_eos_4000d.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/canon_eos_4000d_review"
  },
  "nikon-d3400": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/b42593ab980b4d05bbb6fcb0d1c29513.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d3400_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d3400_review"
  },
  "canon-1200d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e1b4c6c9596d48f0859fd7500d0353e1.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr818_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr818.html"
  },
  "canon-m": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/c6f7ed28725847918de789e1e9e37f78.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr812_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr812.html"
  },
  "canon-850d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/c6ea0ff92757469f830015d3f851946b.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2021/02/dslr892_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr892.html"
  },
  "canon-1dx": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/3193fe82fc1a420488bf2e6a044b456a.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/11/dslr809-1_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/11/dslr809-2_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr809.html"
  },
  "panasonic-g95": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/69ff0ce00eca45da8648f0b318a54a60.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_g90_official.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_g90_review"
  },
  "fujifilm-x100t": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/62042b6ee69f494dac959474617334e9.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2017/09/480xcom_MH0409_X100T.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x100t/"
  },
  "sony-fx2": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/31f4b9ac01804148b3a9bf1adbc43a65.png"
+   "https://old.imaging-resource.com/ee_uploads/profiles/sony_fx2_front.png",
+   "https://old.imaging-resource.com/ee_uploads/profiles/fx2_side_profile.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Imaging Resource",
+  "page": "https://old.imaging-resource.com/news/2025/05/28/Sony-announces-the-fx2-compact-cinema-camera-designed-for-hybrid-creators"
  },
  "canon-m5": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/c82e6664d5674e84b8d6c6ff62625394.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2017/05/dslr854_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr854.html"
  },
  "canon-1300d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/78d8571b33554beebca6d23636f02f68.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2016/04/dslr848_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr848.html"
  },
  "canon-m200": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/26e33a77cac64f9083dcc49bd8a8ebc2.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2020/10/dslr888_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2020/10/dslr888-2_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr888.html"
  },
  "canon-77d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/55383477b3ed4a2c8b0bd4b1a36cf7ee.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2017/05/dslr852_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr852.html"
  },
  "canon-650d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/d1894f9271d34adbafe4e940dd5af77e.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr811_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr811.html"
  },
  "canon-1100d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/b9fc7b6b2f1c4af78905ad8f5857b278.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr807-1_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/05/dslr807-2_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr807.html"
  },
  "sony-a7r": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/0ca51337c3254e039b1f83f8ade0e1f6.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a7r_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a7r_review"
  },
  "canon-100d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/ea7c0f23e68348eb9b8437b3dfef5915.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr815_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr815.html"
  },
  "sony-a5000": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/3eec88bd34b54130b14bf7bde2c014f7.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a5000_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a5000_review"
  },
  "canon-700d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/7cb6e49552b24d3c90437bfe93494f6d.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/08/dslr814_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr814.html"
  },
  "canon-g7x": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/3583de09ef0e493a9f4a9a1316d257e3.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/05/dcc657_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dcc657.html"
  },
  "canon-760d": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e49d5f7ed94840c0babe2880f98f2c8f.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/11/dslr827_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr827.html"
  },
  "canon-m100": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/b94b687abb4f43eab199cbb65ab2ea4e.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2018/08/dslr867_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2018/08/dslr867-2_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr867.html"
  },
  "canon-5ds": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/9838028811e74ad5bce7a3982f935133.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/11/dslr828_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr828.html"
  },
  "sony-rx100": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/143684d1a0a74851a1ff178fc91c3350.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_cybershot_dsc_rx100_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_cybershot_dsc_rx100_review"
  },
  "canon-m3": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/f39742a607c94040ba89e92cc93056f3.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/05/dslr820-1_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2015/05/dslr820-2_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr820.html"
  },
  "sony-rx10": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/585a5fcbd261484094148c0d34c80b39.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_cybershot_dsc_rx10_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_cybershot_dsc_rx10_review"
  },
  "nikon-d3100": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/3619f32226304aca99fd7f72c470363a.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d3100_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d3100_review"
  },
  "canon-g5xii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/1a1567691234445dacbf7c5c73102fc1.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2020/07/dcc885_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dcc885.html"
  },
  "sony-rx100ii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/101f8ef7b86c453eb162660b8c1f4411.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_cybershot_dsc_rx100_ii_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_cybershot_dsc_rx100_ii_review"
  },
  "nikon-d3200": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/b1075a1391724ee5b1dd37d3ca3ae091.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d3200_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d3200_review"
  },
  "nikon-d4": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/043189163a3a473f92e62cc18b015342.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d4_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d4_review"
  },
  "nikon-d600": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e05ddda643454748b9590711b3898957.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d600_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d600_review"
  },
  "nikon-d5200": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/33f46a287d5742ab86dc54cdf0a26467.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d5200_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d5200_review"
  },
  "nikon-d5100": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/91908e3a6165474f9f5631b0c9a46144.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d5100_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d5100_review"
  },
  "nikon-df": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/f5216216ef8e466fbfff91c4b5ab9989.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_df_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_df_review"
  },
  "nikon-d4s": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/69306eddf28a4f3ab658352b55c7af31.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d4s_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d4s_review"
  },
  "nikon-d3300": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/37a977dacdd24e4ba12c4a251d7c1eaa.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d3300_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d3300_review"
  },
  "nikon-d5500": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e2278db08601429b9cfe88d4955bbd26.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/nikon_d5500_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/nikon_d5500_review"
  },
  "fujifilm-xpro1": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/44d8bc0489744cc0b746026ab8a4b3de.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2019/04/480xcom_MH0409_X_Pro1.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-pro1/"
  },
  "fujifilm-xe1": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/11d9c6b2b3e44760baec04c474459ee3.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2019/04/480xcom_MH0409_X_E1.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-e1/"
  },
  "fujifilm-xe2": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/8f71a42096f34f418b4d2db5fb256195.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2017/09/480xcom_MH0409_X_E2.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-e2/"
  },
  "canon-m6": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/d4c1997f2f0f45698dd33a5ca83df5dc.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2017/05/dslr855-1_b.jpg",
+   "https://global.canon/ja/c-museum/wp-content/uploads/2017/05/dslr855-2_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dslr855.html"
  },
  "fujifilm-xa5": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/1fe90a6fc0744f11b53edfb12b83210e.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2018/01/8_thum_x-a5.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-a5/"
  },
  "fujifilm-xt100": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/46bd329e0338482897d5208fc0a7ae94.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2018/05/6_thum_x-t100.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-t100/"
  },
  "fujifilm-gfx50r": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/01c764226474421da512cdeb0fdf0e8c.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2018/09/0_thum_gfx50r.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/gfx-50r/"
  },
  "fujifilm-x100s": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e61dab8634b34de582ab8bab33b56dac.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2019/04/480xcom_MH0409_X100S.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x100s/"
  },
  "fujifilm-xa7": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/5f8f6e58d8ef47b09d374e6e1fe40d1f.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2019/08/x-a7_thum.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-a7/"
  },
  "fujifilm-xt200": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/79c35563a99d47249abea1eae1d6e46c.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2020/01/x-t200_thum.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-t200/"
  },
  "fujifilm-gfx100": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/d6070c51b27f4b21b7d3c94e06b7b587.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2018/09/gfx100_thum.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/gfx100/"
  },
  "fujifilm-gfx50sii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/d9038a149f9b454a8387ed20b462167b.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2021/09/rghs_GFX50SII_thumbnail.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/gfx50s-ii/"
  },
  "fujifilm-gfx100rf": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/e33c4836f8fb46deaa9ee62da77f501b.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/03/product-list_gfx100rf.jpg",
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/03/GFX100RF_KV_black-back_28.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/gfx100rf/"
  },
  "fujifilm-xt30iii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/038e4ab0066a46a4bc3ef5bc8e9d233c.png"
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/10/thum_x-t30-iii-004c6e21.webp"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/global/products/cameras/x-t30-iii/"
  },
  "panasonic-gh3": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/51f8c10211e54e4fbdecae689c650bc0.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_dmc_gh3_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_dmc_gh3_review"
  },
  "panasonic-gx85": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/def44d4716be4f8992499728f6b8bc97.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_dmc_gx80_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_dmc_gx80_review"
  },
  "panasonic-gx9": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/3c2f48bb691a41dc885c66a9b1aefb72.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_gx9.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_gx9_review"
  },
  "canon-powershot-v1": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/5723f9b994204cf1a16c05e654245288.png"
+   "https://global.canon/ja/c-museum/wp-content/uploads/2026/06/dcc914_b.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Camera Museum",
+  "page": "https://global.canon/en/c-museum/product/dcc914.html"
  },
  "panasonic-s1ii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/8a52f3a6964f44c8a6474eb2a5d20076.png"
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii/panasonic_lumix_s1_ii_02.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii/panasonic_lumix_s1_ii_07.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii/panasonic_lumix_s1_ii_14.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii/panasonic_lumix_s1_ii_15.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii/panasonic_lumix_s1_ii_12.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii/panasonic_lumix_s1_ii_17.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_s1_ii_review"
  },
  "panasonic-s1iie": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/2485071280c246dfbcb6defb743b14ad.png"
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii_e/panasonic_lumix_s1_ii_e_02.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii_e/panasonic_lumix_s1_ii_e_04.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii_e/panasonic_lumix_s1_ii_e_10.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii_e/panasonic_lumix_s1_ii_e_07.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii_e/panasonic_lumix_s1_ii_e_13.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1_ii_e/panasonic_lumix_s1_ii_e_09.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_s1_iie_review"
  },
  "panasonic-s1rii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/358f3e79cca84b9da60e5fdf86267d28.png"
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1r_ii/panasonic_lumix_s1r_ii_04.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1r_ii/panasonic_lumix_s1r_ii_09.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1r_ii/panasonic_lumix_s1r_ii_12.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1r_ii/panasonic_lumix_s1r_ii_17.jpg",
+   "https://img.photographyblog.com/reviews/panasonic_lumix_s1r_ii/panasonic_lumix_s1r_ii_21.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_s1r_ii_review"
  },
  "sony-rx10iii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/3c3a2463af8a48ec9462a2b809fdb376.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/65842/sony_rx10_iii_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_cybershot_dsc_rx10_iii_review"
  },
  "sony-rx1riii": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/b942fd101fa048a7b3479b6e56c050ec.png"
+   "https://www.engadget.com/engadget/sony-rx1r-iii-review-waiting-10-years-to-be-underwhelmed-160036397/d2005e90-8413-11f0-9eef-7af326753f12.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Engadget",
+  "page": "https://www.engadget.com/cameras/sony-rx1r-iii-review-waiting-10-years-to-be-underwhelmed-160036397.html"
  },
  "panasonic-g7": {
   "files": [
-   "https://www.dpreview.com/wp-content/uploads/2013/02/7175779103-G7_k_slant.png"
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_dmc_g7_review.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_dmc_g7_review"
  },
  "dji-osmo-action": {
   "files": [
@@ -3501,11 +3423,10 @@
  },
  "gopro-max": {
   "files": [
-   "https://future.dpreview.com/wp-content/uploads/2019/01/1c7156aa515c4f08b5294a13ad04a90a.png"
+   "https://gopro.com/on/demandware.static/-/Sites-gopro-products/default/dw6eb1670b/images/Product%20Images/cameras/CHDHZ-203-master/plp-product-MAX-v2.png"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "GoPro",
+  "page": "https://gopro.com/en/us/shop/cameras/max/CHDHZ-202-master.html"
  },
  "gopro-hero-2024": {
   "files": [
@@ -3595,37 +3516,26 @@
   "page": "https://store.hohem.com/",
   "title": ""
  },
- "sony-a7rvi": {
-  "files": [
-   "https://future.dpreview.com/wp-content/uploads/2026/05/ffcf3d09063843c5b8d67cdee38b57b5.avif"
-  ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
- },
  "canon-r6v": {
   "files": [
-   "https://www.dpreview.com/wp-content/uploads/2026/05/a7b7b7aac53142389b920b3880c555b7.avif"
+   "https://www.canon.ca/dam/products/BUSINESS-UNIT/ITCG/Cameras/EOS-Cameras/Mirrorless/Thumbnails/EOS-R6-V-Thumbnail.webp"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Canon Canada",
+  "page": "https://www.canon.ca/en/product?name=EOS_R6_V"
  },
  "sony-rx10v": {
   "files": [
-   "https://www.dpreview.com/wp-content/uploads/2026/07/MI_RX10-V_front.avif"
+   "https://theasc.com/wp-content/uploads/2026/07/NP-SonyRX10-V_front.jpeg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "American Cinematographer",
+  "page": "https://theasc.com/article/sony-announces-rx10-v/"
  },
  "panasonic-l10": {
   "files": [
-   "https://www.dpreview.com/wp-content/uploads/2026/05/c2edd015c419448aa4aebca55d5f6321.avif"
+   "https://www.engadget.com/img/gallery/panasonic-lumix-l10-review-a-stylish-and-capable-compact-camera/wrap-up-1787933431.jpg"
   ],
-  "source": "DPReview",
-  "page": "https://www.dpreview.com/products",
-  "title": ""
+  "source": "Engadget",
+  "page": "https://www.engadget.com/2246463/panasonic-lumix-l10-review/"
  },
  "gopro-mission-1-pro": {
   "files": [
@@ -3725,56 +3635,46 @@
  },
  "insta360-one-x": {
   "files": [
-   "https://www.mpb.com/media-service/73a8bcf3-6a2d-4364-863e-57bbe381eb1c"
+   "https://cdn.mos.cms.futurecdn.net/imy6PVdZnv4TZk22wsUi4M-900-80.jpg"
   ],
-  "source": "MPB",
-  "page": "https://www.mpb.com/en-us/product/insta360-one-x",
-  "title": ""
+  "source": "TechRadar",
+  "page": "https://www.techradar.com/reviews/insta360-one-x"
  },
  "insta360-one-x2": {
   "files": [
-   "https://www.mpb.com/media-service/23f3b962-a810-429b-8da8-2b3dd6562dde"
+   "https://cdn.mos.cms.futurecdn.net/K3sXR4a8Fhm4TaLRfBKpt3-2560-80.jpg",
+   "https://cdn.mos.cms.futurecdn.net/cUrsHymkMjcbBP2rqfufu8-2560-80.jpg"
   ],
-  "source": "MPB",
-  "page": "https://www.mpb.com/en-us/product/insta360-one-x2",
-  "title": ""
+  "source": "TechRadar",
+  "page": "https://www.techradar.com/reviews/insta360-one-x2"
  },
  "insta360-one-rs-1inch": {
   "files": [
-   "https://www.mpb.com/media-service/ae083cd0-cd85-4fbf-b0de-35e1f6db378a",
-   "https://www.mpb.com/media-service/9096ba07-b029-4a05-8bf2-5efffdc9ff74",
-   "https://www.mpb.com/media-service/3632f757-ebde-4bd8-8cf7-21363d69923b"
+   "https://www.cameralabs.com/wp-content/uploads/2022/06/insta360-one-rs-1-inch-360-hero-2.jpg"
   ],
-  "source": "MPB",
-  "page": "https://www.mpb.com/en-us/product/insta360-one-rs-1-inch-360",
-  "title": ""
+  "source": "Cameralabs",
+  "page": "https://www.cameralabs.com/insta360-one-rs-1-inch-360-edition-review/"
  },
  "gopro-hero7": {
   "files": [
-   "https://www.mpb.com/media-service/34addacc-312f-42ad-ab59-0313d4bd49e7",
-   "https://www.mpb.com/media-service/df01cdd8-ea0c-4570-8201-59b8d6375514",
-   "https://www.mpb.com/media-service/432eeb24-1a3e-4280-802c-b1fd0771fdcd",
-   "https://www.mpb.com/media-service/7f2bcf7b-2e16-446e-b119-a25e6c9a52ca"
+   "https://www.engadget.com/engadget/2018-09-20-gopro-hero-7-black-review/_MG_7137_1800.jpg"
   ],
-  "source": "MPB",
-  "page": "https://www.mpb.com/en-us/product/gopro-hero7-black",
-  "title": ""
+  "source": "Engadget",
+  "page": "https://www.engadget.com/2018-09-20-gopro-hero-7-black-review.html"
  },
  "sony-burano": {
   "files": [
-   "https://pro.sony/s3/2023/08/31113149/Burano-Hero-image-v2-1000x700.png.png"
+   "https://media.newsshooter.com/wp-content/uploads/2023/09/BURANO-Large-1-scaled.jpeg"
   ],
-  "source": "Sony",
-  "page": "https://pro.sony/ue_US/products/digital-cinema-cameras/burano",
-  "title": ""
+  "source": "Newsshooter",
+  "page": "https://www.newsshooter.com/2023/09/12/sony-burano/"
  },
  "sony-venice-2": {
   "files": [
-   "https://pro.sony/s3/2021/10/31115504/VENICE-2_hero-image_without-Netflix.png"
+   "https://media.newsshooter.com/wp-content/uploads/2021/11/Screenshot-2021-11-11-at-12.01.27-PM-scaled.jpg"
   ],
-  "source": "Sony",
-  "page": "https://pro.sony/ue_US/products/digital-cinema-cameras/venice2",
-  "title": ""
+  "source": "Newsshooter",
+  "page": "https://www.newsshooter.com/?p=151305"
  },
  "canon-c700": {
   "files": [
@@ -4124,5 +4024,1435 @@
   "source": "B&H Photo Video",
   "page": "https://www.bhphotovideo.com/c/product/999838-REG/",
   "title": ""
+ },
+ "ricoh-gr-ii": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/common/img/ogp_gr-2.png"
+  ],
+  "source": "Ricoh",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/gr-2/",
+  "title": ""
+ },
+ "pentax-k1-ii": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/common/img/ogp_k-1-2.png"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/k-1-2/",
+  "title": ""
+ },
+ "pentax-k1": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/common/img/ogp_k-1.png"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/k-1/",
+  "title": ""
+ },
+ "pentax-k70": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/common/img/ogp_k-70.png"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/k-70/",
+  "title": ""
+ },
+ "pentax-kp": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/common/img/ogp_kp.png"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/kp/",
+  "title": ""
+ },
+ "pentax-645z": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/common/img/ogp_645z.png"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/645z/",
+  "title": ""
+ },
+ "fujifilm-x70": {
+  "files": [
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2018/05/480xcom_MH0409_X70.jpg"
+  ],
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/en-us/products/cameras/x70/",
+  "title": ""
+ },
+ "nikon-p1000": {
+  "files": [
+   "https://images.cdn.us-central1.gcp.commercetools.com/f7c8f2bb-aff1-4581-a826-1ad2527be222/Front-26522_P1000_fr-7UEoXOzq.png"
+  ],
+  "source": "Nikon",
+  "page": "https://www.nikonusa.com/p/coolpix-p1000/26522/overview",
+  "title": ""
+ },
+ "nikon-p950": {
+  "files": [
+   "https://images.cdn.us-central1.gcp.commercetools.com/f7c8f2bb-aff1-4581-a826-1ad2527be222/FrontLeft-26532_P950-qNbsMZ-U.png"
+  ],
+  "source": "Nikon",
+  "page": "https://www.nikonusa.com/p/coolpix-p950/26532/overview",
+  "title": ""
+ },
+ "autel-evo-max-4t": {
+  "files": [
+   "https://www.autelrobotics.com/wp-content/uploads/2024/08/max.png"
+  ],
+  "source": "Autel",
+  "page": "https://www.autelrobotics.com/productdetail/evo-max-series/",
+  "title": ""
+ },
+ "autel-evo-lite-plus": {
+  "files": [
+   "https://www.autelrobotics.com/wp-content/uploads/2023/06/2023022319334231.png"
+  ],
+  "source": "Autel",
+  "page": "https://www.autelrobotics.com/productdetail/evo-lite-series/",
+  "title": ""
+ },
+ "autel-evo-nano-plus": {
+  "files": [
+   "https://www.autelrobotics.com/wp-content/uploads/2023/06/2023022319321947.png"
+  ],
+  "source": "Autel",
+  "page": "https://www.autelrobotics.com/productdetail/evo-nano-series/",
+  "title": ""
+ },
+ "leica-sl3": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/10607_Leica_SL3_frontal_sensor.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/10607_Leica_SL3_back.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/10607_Leica_SL3_top.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/10607_Leica_SL3_right.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-sl3",
+  "title": ""
+ },
+ "leica-sl3-s": {
+  "files": [
+   "https://leica-camera.com/sites/default/files/styles/meta_tag_product_image/public/pm-14662-10643_Leica_SL3-S_frontal_cap_1920px.webp?itok=XN3Lq1Oo"
+  ],
+  "source": "Leica",
+  "page": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-s-black",
+  "title": ""
+ },
+ "leica-sl3-p": {
+  "files": [
+   "https://leica-camera.com/sites/default/files/styles/meta_tag_product_image/public/pm-27861-10664_Leica_SL3-P_front_cap_1920px.webp?itok=17suNuRP"
+  ],
+  "source": "Leica",
+  "page": "https://leica-camera.com/en-US/photography/cameras/sl/sl3-p-black",
+  "title": ""
+ },
+ "leica-q3-43": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19084_Leica_Q3-43_front.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19084_Leica_Q3_43_hero.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19084_Leica_Q3_43_back.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19084_Leica_Q3_43_top.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-q3-43-black",
+  "title": ""
+ },
+ "leica-q3-43-mono": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19203_Leica_Q3_43_Monochrom_front_HiRes-square.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19203_Leica_Q3_43_Monochrom_back_HiRes-square.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19203_Leica_Q3_43_Monochrom_top_HiRes-square.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19203_Leica_Q3_43_Monochrom_right_HiRes-square.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-q3-43-monochrom",
+  "title": ""
+ },
+ "leica-m-ev1": {
+  "files": [
+   "https://leica-camera.com/sites/default/files/styles/meta_tag_product_image/public/pm-24976-20229_Leica_M_EV1_front_1920px.webp?itok=8Kyp3h5n"
+  ],
+  "source": "Leica",
+  "page": "https://leica-camera.com/en-US/photography/cameras/m/m-ev1-black",
+  "title": ""
+ },
+ "leica-m11": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_M11_black_front_HiRes_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_M11_black_back_HiRes_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_M11_black_top_HiRes_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_M11_black_links_HiRes_RGB.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-m11-black-finish",
+  "title": ""
+ },
+ "leica-m11-p": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/20214_M11-P_silver_front_LoRes.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/20214_M11-P_silver_back_LoRes.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/20214_M11-P_silver_top_LoRes.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/20214_M11-P_silver_right_LoRes.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-m11-p-silver-chrome-finish",
+  "title": ""
+ },
+ "leica-m11-mono": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20208_Leica_M11_Monochrom_front.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20208_Leica_M11_Monochrom_back.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/image011.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20208_Leica_M11_Monochrom_left.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-m11-monochrom",
+  "title": ""
+ },
+ "leica-q3": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19080_Leica_Q3_front.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19080_Leica_Q3_back.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19080_Leica_Q3_top_hood.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19080_Leica_Q3_links_ausgeklappt.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-q3",
+  "title": ""
+ },
+ "leica-q3-mono": {
+  "files": [
+   "https://leica-camera.com/sites/default/files/styles/meta_tag_product_image/public/pm-25070-19200_Leica_Q3_Monochrom_front_1920px.webp?itok=QzZlu9zL"
+  ],
+  "source": "Leica",
+  "page": "https://leica-camera.com/en-US/photography/cameras/q/q3-monochrom",
+  "title": ""
+ },
+ "leica-d-lux-8": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19191_D-Lux8_front_4d4a219b-3bab-4fd0-8b7e-17ce41cc661d.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19191_D-Lux8_back_bc990d7a-f64b-4ee1-ab00-f5269534e7b1.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19191_D-Lux8_top_bb45f3e6-caaf-45ab-a45c-f88f040eb890.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/19191_D-Lux8_right.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-d-lux-8",
+  "title": ""
+ },
+ "red-komodo": {
+  "files": [
+   "https://images.reddigitalcinema.com/og/komodo.jpg"
+  ],
+  "source": "RED",
+  "page": "https://www.red.com/komodo",
+  "title": ""
+ },
+ "red-komodo-x": {
+  "files": [
+   "https://images.reddigitalcinema.com/og/komodo-x.jpg"
+  ],
+  "source": "RED",
+  "page": "https://www.red.com/komodo-x",
+  "title": ""
+ },
+ "red-vraptor": {
+  "files": [
+   "https://images.reddigitalcinema.com/og/v-raptor.jpg"
+  ],
+  "source": "RED",
+  "page": "https://www.red.com/v-raptor",
+  "title": ""
+ },
+ "arri-alexa-35": {
+  "files": [
+   "https://www.arri.com/resource/image/276608/landscape_ratio1x0_38/1920/737/5b3aaab91ff99ac3127db9680a0e003f/8A3E756C21D640943FDDB2465A608461/alexa-35.jpg"
+  ],
+  "source": "ARRI",
+  "page": "https://www.arri.com/en/camera-systems/cameras/alexa-35",
+  "title": ""
+ },
+ "arri-alexa-mini-lf": {
+  "files": [
+   "https://www.arri.com/resource/image/83566/landscape_ratio1x0_38/1920/737/e0d0c3b14d8089ad5b4420cf2a17ca8d/B78BBB86B355C816619CB86FAA162A51/cr-2019-alexa-mini-lf-product-image-1920x833.jpg"
+  ],
+  "source": "ARRI",
+  "page": "https://www.arri.com/en/camera-systems/cameras/alexa-mini-lf",
+  "title": ""
+ },
+ "arri-alexa-mini": {
+  "files": [
+   "https://www.arri.com/resource/image/33868/landscape_ratio1x0_38/1920/737/36c2033e613a925c9926ae7d0e9c78bc/491247BFF21D65B50390A0C92651780E/alexa-mini-overview-freigestellt.jpg"
+  ],
+  "source": "ARRI",
+  "page": "https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-mini",
+  "title": ""
+ },
+ "arri-amira": {
+  "files": [
+   "https://www.arri.com/resource/image/33916/landscape_ratio1x0_38/1920/737/90123bcf69e3bf5f9549d80209b40075/902F6A544FCACBE2AA88B0B4C4BD8E00/amira-product-image.jpg"
+  ],
+  "source": "ARRI",
+  "page": "https://www.arri.com/en/camera-systems/cameras/amira",
+  "title": ""
+ },
+ "zcam-e2": {
+  "files": [
+   "https://www.z-cam.com/wp-content/uploads/2018/04/cinematic-camera-e2-homepage6.png"
+  ],
+  "source": "Z CAM",
+  "page": "https://www.z-cam.com/e2/",
+  "title": ""
+ },
+ "bmd-pocket-4k": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-pocket-cinema-camera-4k@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-pocket-6k-g2": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-pocket-cinema-camera-6k-g2@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-pocket-6k-pro": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-pocket-cinema-camera-6k-pro@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-cc6k": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-cinema-camera-6k@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-pyxis-6k": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-pyxis-6k@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-pyxis-12k": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-pyxis-12k@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-ursa-cine-12k": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-ursa-cine-12k@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-ursa-12k": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-ursa-mini-pro-12k@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "bmd-ursa-g2": {
+  "files": [
+   "https://images.blackmagicdesign.com/images/products/landing/products/digital-film-cameras/blackmagic-ursa-mini-pro-46k-g2@2x.jpg"
+  ],
+  "source": "Blackmagic",
+  "page": "https://www.blackmagicdesign.com/products",
+  "title": ""
+ },
+ "om-1-ii": {
+  "files": [
+   "https://nala.explore.omsystem.com/media/catalog/product/transparent/o/m/om-1-mark-ii-body-product-image-body_o_95.webp?width=800&optimize=medium&fit=bounds"
+  ],
+  "source": "OM System",
+  "page": "https://explore.omsystem.com/us/en/om-1-mark-ii-body",
+  "title": ""
+ },
+ "om-3": {
+  "files": [
+   "https://nala.explore.omsystem.com/media/catalog/product/o/m/om-3-body-02.webp?width=800&optimize=medium&fit=bounds"
+  ],
+  "source": "OM System",
+  "page": "https://explore.omsystem.com/us/en/om-3-body",
+  "title": ""
+ },
+ "om-5-ii": {
+  "files": [
+   "https://nala.explore.omsystem.com/media/catalog/product/c/6/c60_om-5markii_blk_front_copy.webp?width=800&optimize=medium&fit=bounds"
+  ],
+  "source": "OM System",
+  "page": "https://explore.omsystem.com/us/en/om-5-mark-ii-body-black",
+  "title": ""
+ },
+ "olympus-em10-iv": {
+  "files": [
+   "https://nala.explore.omsystem.com/media/catalog/product/transparent/e/-/e-m10_mark_iv_black.webp?width=800&optimize=medium&fit=bounds"
+  ],
+  "source": "Olympus",
+  "page": "https://explore.omsystem.com/us/en/om-d-e-m10-mark-iv-body-black",
+  "title": ""
+ },
+ "om-pen": {
+  "files": [
+   "https://nala.explore.omsystem.com/media/catalog/product/p/e/pen-body-black-front_1.webp?width=800&optimize=medium&fit=bounds"
+  ],
+  "source": "OM System",
+  "page": "https://explore.omsystem.com/us/en/pen-body-black",
+  "title": ""
+ },
+ "om-tg7": {
+  "files": [
+   "https://nala.explore.omsystem.com/media/catalog/product/transparent/t/g/tg-7_blk.webp?width=800&optimize=medium&fit=bounds"
+  ],
+  "source": "OM System",
+  "page": "https://explore.omsystem.com/us/en/cameras/tough",
+  "title": ""
+ },
+ "sigma-bf": {
+  "files": [
+   "https://www.sigmaphoto.com/media/catalog/product/p/r/product_img01_1.png"
+  ],
+  "source": "Sigma",
+  "page": "https://www.sigmaphoto.com/bf-camera",
+  "title": ""
+ },
+ "sigma-fp-l": {
+  "files": [
+   "https://www.sigmaphoto.com/media/catalog/product/f/p/fpl-body-01_1.png"
+  ],
+  "source": "Sigma",
+  "page": "https://www.sigmaphoto.com/sigma-fp-l-camera",
+  "title": ""
+ },
+ "sigma-fp": {
+  "files": [
+   "https://www.sigmaphoto.com/media/catalog/product/p/d/pdp-image-fp1.jpg"
+  ],
+  "source": "Sigma",
+  "page": "https://www.sigmaphoto.com/sigma-fp",
+  "title": ""
+ },
+ "ricoh-gr-iv": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/resources/english/products/gr-4/top/img/camera.png"
+  ],
+  "source": "Ricoh",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/gr-4/",
+  "title": ""
+ },
+ "ricoh-gr-iii": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/english/products/gr-3/top/img/product-gr3.png"
+  ],
+  "source": "Ricoh",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/gr-3/",
+  "title": ""
+ },
+ "ricoh-gr-iiix": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/english/products/gr-3/top/img/product-gr3x.png"
+  ],
+  "source": "Ricoh",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/gr-3/",
+  "title": ""
+ },
+ "pentax-k3-iii": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/english/products/k-3-3/top/img/kv-body-fix.png"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/k-3-3/",
+  "title": ""
+ },
+ "pentax-kf": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/english/products/kf/top/img/main_img_01-1.jpg",
+   "https://www.ricoh-imaging.co.jp/english/products/kf/top/img/main_img_01-2.jpg",
+   "https://www.ricoh-imaging.co.jp/english/products/kf/top/img/main_img_01-3.jpg",
+   "https://www.ricoh-imaging.co.jp/english/products/kf/top/img/main_img_01-6.jpg"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/kf/",
+  "title": ""
+ },
+ "pentax-k5-ii": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/english/products/k-5-2/img/image_01.jpg"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/k-5-2/",
+  "title": ""
+ },
+ "pentax-k3": {
+  "files": [
+   "https://www.ricoh-imaging.co.jp/english/products/k-3/top/img/main_img_01.jpg",
+   "https://www.ricoh-imaging.co.jp/english/products/k-3/top/img/main_img_02.jpg",
+   "https://www.ricoh-imaging.co.jp/english/products/k-3/top/img/main_img_03.jpg",
+   "https://www.ricoh-imaging.co.jp/english/products/k-3/top/img/main_img_04.jpg"
+  ],
+  "source": "Pentax",
+  "page": "https://www.ricoh-imaging.co.jp/english/products/k-3/",
+  "title": ""
+ },
+ "sigma-fp2": {
+  "files": [
+   "https://www.sigma-global.com/cameras/images/fp2_details_01.jpg",
+   "https://www.sigma-global.com/cameras/images/fp2_details_02.jpg"
+  ],
+  "source": "Sigma",
+  "page": "https://www.sigma-global.com/en/cameras/fp2/",
+  "title": ""
+ },
+ "fujifilm-xt6": {
+  "files": [
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2026/12/X-T6_front_XF16-55_black_thumb_ac82af1.webp"
+  ],
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/en-us/products/cameras/x-t6/",
+  "title": ""
+ },
+ "fujifilm-x-half": {
+  "files": [
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/05/x-hf1-placeholder-thumbnail-charcoal-73646e81-8615-4f61-a627-cc1354e44101.jpg",
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/05/meta-data.001.jpeg"
+  ],
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/en-us/products/cameras/x-hf1/",
+  "title": ""
+ },
+ "fujifilm-eterna-55": {
+  "files": [
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/09/featured-img-ETERNA.jpg",
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2025/09/rank-math-eterna-1.jpg"
+  ],
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/en-us/products/cameras/gfx-eterna-55/",
+  "title": ""
+ },
+ "fujifilm-xf10": {
+  "files": [
+   "https://fujifilm-x.b-cdn.net/wp-content/uploads/2018/07/2_thum_xf10.jpg"
+  ],
+  "source": "Fujifilm",
+  "page": "https://www.fujifilm-x.com/en-us/products/cameras/xf10/",
+  "title": ""
+ },
+ "skydio-x10": {
+  "files": [
+   "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/22114158c43e8d8b005a075297ffaa0a6a379954-2930x1120.png?w=1200&auto=format",
+   "https://cdn.sanity.io/images/mgxz50fq/production-v3-red/4052e0525f08e72fa2334a4673a5ee6785b49ae8-2928x1358.png?w=1200&auto=format"
+  ],
+  "source": "Skydio",
+  "page": "https://www.skydio.com/x10",
+  "title": ""
+ },
+ "sjcam-c300": {
+  "files": [
+   "https://static.sjcam.com/www/uploads/2023/01/C300-White-SJCAM-Action-Camera-1.jpg"
+  ],
+  "source": "SJCAM",
+  "page": "https://www.sjcam.com/product/c300/",
+  "title": ""
+ },
+ "sjcam-sj10-pro": {
+  "files": [
+   "https://static.sjcam.com/www/uploads/2023/01/sj10-pro-dual-screen-sjcam-action-camera.jpg"
+  ],
+  "source": "SJCAM",
+  "page": "https://www.sjcam.com/",
+  "title": ""
+ },
+ "hasselblad-x2d-ii": {
+  "files": [
+   "https://cdn.hasselblad.com/f/77891/600x400/4168b4c4e3/x-system-x2dii.jpg",
+   "https://cdn.hasselblad.com/f/77891/1920x1080/5be9e8c40e/touchscreen_pc_01.jpg"
+  ],
+  "source": "Hasselblad",
+  "page": "https://www.hasselblad.com/x-system/",
+  "title": ""
+ },
+ "hasselblad-x2d": {
+  "files": [
+   "https://cdn.hasselblad.com/f/77891/600x400/d485e93d4e/x-system-x2d-top-listing.jpg",
+   "https://cdn.hasselblad.com/f/77891/600x400/1f4a1cbfd3/x-system-x2d-firmware-listing.jpg"
+  ],
+  "source": "Hasselblad",
+  "page": "https://www.hasselblad.com/x-system/",
+  "title": ""
+ },
+ "hasselblad-x1d-ii": {
+  "files": [
+   "https://cdn.hasselblad.com/f/77891/600x400/cf228f5279/x-system-x1d2-top-listing.jpg"
+  ],
+  "source": "Hasselblad",
+  "page": "https://www.hasselblad.com/x-system/",
+  "title": ""
+ },
+ "hasselblad-h6d-100c": {
+  "files": [
+   "https://cdn.hasselblad.com/f/77891/2048x1075/2f39dbdf34/h6d_front_darkgrey.jpg"
+  ],
+  "source": "Hasselblad",
+  "page": "https://www.hasselblad.com/h-system/h6d-100c/",
+  "title": ""
+ },
+ "kinefinity-vista": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0800/3040/0535/files/vista-kinemount.png",
+   "https://cdn.sanity.io/images/dvjfy2ot/production/d1dc727c9ada7c2847b3e64f64fc1ba5f581ec76-2400x1600.jpg"
+  ],
+  "source": "Kinefinity",
+  "page": "https://www.kinefinity.com/products/vista",
+  "title": ""
+ },
+ "kinefinity-edge-8k": {
+  "files": [
+   "https://cdn.sanity.io/images/dvjfy2ot/production/af87a9fffdc06da6fa626c40de74650580d53db7-1920x1080.png"
+  ],
+  "source": "Kinefinity",
+  "page": "https://www.kinefinity.com/products/mavo-edge-8k",
+  "title": ""
+ },
+ "antigravity-a1": {
+  "files": [
+   "https://static.antigravity.tech/assets/6bf4360223260e6cd0223c1f00e4dd97/home-benefit_home_benefit-drone-pc_400x200@2x.png",
+   "https://static.antigravity.tech/assets/1d69946c47f48e5f3ce937f4944b1fca/%E9%A3%9E%E8%A1%8C%E7%8E%A9%E6%B3%95.jpg"
+  ],
+  "source": "Antigravity",
+  "page": "https://www.antigravity.tech/",
+  "title": ""
+ },
+ "fimi-x8-mini": {
+  "files": [
+   "https://www.fimi.com/static/images/nav/X8m-400-400.png"
+  ],
+  "source": "FIMI",
+  "page": "https://www.fimi.com/fimi-x8-mini.html",
+  "title": ""
+ },
+ "insta360-luna-ultra": {
+  "files": [
+   "https://wassets.insta360.com/common/f92da66f20614bb2a36bf7979468de5d/0.png"
+  ],
+  "source": "Insta360",
+  "page": "https://www.insta360.com/product/insta360-luna-ultra",
+  "title": ""
+ },
+ "insta360-luna-pro": {
+  "files": [
+   "https://wassets.insta360.com/common/571676f7afe741cfa1822b8359c02bad/0.png"
+  ],
+  "source": "Insta360",
+  "page": "https://www.insta360.com/product/insta360-luna-pro",
+  "title": ""
+ },
+ "akaso-brave-8": {
+  "files": [
+   "https://www.akasotech.com/images/pc/brave8/b8_banner_min.jpg"
+  ],
+  "source": "AKASO",
+  "page": "https://www.akasotech.com/brave8",
+  "title": ""
+ },
+ "kandao-qoocam-3": {
+  "files": [
+   "https://www.kandaovr.com/social-media-img/qoocam3.jpg"
+  ],
+  "source": "Kandao",
+  "page": "https://www.kandaovr.com/qoocam-3",
+  "title": ""
+ },
+ "kodak-az528": {
+  "files": [
+   "https://www.kodakpixpro.com/cameras/astro-zoom/az528/images/hero-slider/az528-hero.png",
+   "https://www.kodakpixpro.com/cameras/astro-zoom/az528/images/hero-slider/az528-flash-up.png",
+   "https://www.kodakpixpro.com/cameras/astro-zoom/az528/images/hero-slider/az528-zoom-out.png"
+  ],
+  "source": "Kodak",
+  "page": "https://www.kodakpixpro.com/cameras/astro-zoom/az528/",
+  "title": ""
+ },
+ "kodak-fz55": {
+  "files": [
+   "https://www.kodakpixpro.com/cameras/friendly-zoom/fz55/images/hero-slider/slide03.png",
+   "https://www.kodakpixpro.com/cameras/friendly-zoom/fz55/images/hero-slider/slide04.png",
+   "https://www.kodakpixpro.com/cameras/friendly-zoom/fz55/images/hero-slider/slide05.png"
+  ],
+  "source": "Kodak",
+  "page": "https://www.kodakpixpro.com/cameras/friendly-zoom/fz55/",
+  "title": ""
+ },
+ "leica-q": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_Q_silver_front.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_Q_silver.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_Q_silver_top.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/Leica_Q_silver_back.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-q-typ-116-silver-anodized",
+  "title": ""
+ },
+ "leica-sl": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001319_c5c6db44-d514-49ee-8c80-2047baa633fa.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001320.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001321.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001322.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/used-leica-sl-typ-684",
+  "title": ""
+ },
+ "leica-m10": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20000_Leica_M10_black_APO-Summicron_50_front_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20000_Leica_M10_black_back_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20000_Leica_M10_black_APO-Summicron_50_top_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/20000_Leica_M10_black_APO-Summicron_50_right_RGB.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-m10-black-chrome-finish",
+  "title": ""
+ },
+ "leica-cl": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/19301_CL_11080_Vario-Elmar-TL_18-56_ASPH_FRONT_RGB_1024x1024_7e85bbbe-2ce3-479c-9040-62ecf8210d99.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/19301_CL_11080_Leica_Elmar-TL_18-56_TOP_RGB_2659f3b1-1549-40cb-8c2e-204d17cca137.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/19301_CL_11080_Vario-Elmar-TL_18-56_ASPH_LEFT_RGB_1024x1024_a4e2342c-87f2-4569-b4ce-a210ee3f9045.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-cl-vario-bundle-black-with-vario-elmar-tl-18-56mm",
+  "title": ""
+ },
+ "leica-d-lux-7": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/D-Lux-7_black_FRONT_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/D-Lux-7_black_BACK_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/D-Lux-7_black_OFF_TOP_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/D-Lux-7_black_on_TOP_RGB.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-d-lux-7-black",
+  "title": ""
+ },
+ "leica-q2": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001489_e3862ceb-bbd4-4998-bc17-450813c41866.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001490.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001492.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001493.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/used-leica-q2-black-43",
+  "title": ""
+ },
+ "leica-sl2": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001473_f9d8a53f-9156-43c8-8c17-42e76d6ac4ac.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001474.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001475.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001476.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/used-leica-sl2-44",
+  "title": ""
+ },
+ "leica-m10-r": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/LeicaM10-R_black_APO-Summicron50_front_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/LeicaM10-R_black_back_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/LeicaM10-R_black_APO-Summicron_50_top_RGB_1.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/LeicaM10-R_black_withoutlens_front_RGB.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-m10-r-black-chrome",
+  "title": ""
+ },
+ "leica-s3": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/10827_emo_S3_1_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/10827_S3_FRONT_Sensor_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/S3_TOP_RGB.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/products/10827_S3_BACK_RGB.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/leica-s3",
+  "title": ""
+ },
+ "leica-sl2-s": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001218_a7293047-b513-4dea-8bcb-ac6505d79593.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001219.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001220.jpg?width=1000",
+   "https://cdn.shopify.com/s/files/1/0253/1179/files/TB-Photography-1001221.jpg?width=1000"
+  ],
+  "source": "Leica Store Miami",
+  "page": "https://leicastoremiami.com/products/used-leica-sl2-s-recent-leica-cla-4",
+  "title": ""
+ },
+ "canon-r8ii": {
+  "files": [
+   "https://www.canon.ca/dam/products/BUSINESS-UNIT/ITCG/Cameras/EOS-Cameras/Mirrorless/Thumbnails/EOS-R8-Mark-II-Thumbnail.webp"
+  ],
+  "source": "Canon",
+  "page": "https://www.canon.ca/en/product?name=EOS_R8_Mark_II",
+  "title": ""
+ },
+ "canon-v10": {
+  "files": [
+   "https://www.canon.ca/dam/products/BUSINESS-UNIT/ITCG/Cameras/Compact-Digital-Cameras/Expert-Compact-Cameras/PowerShot-V10/PowerShot-V10-Resize.png"
+  ],
+  "source": "Canon",
+  "page": "https://www.canon.ca/en/product?name=PowerShot_V10",
+  "title": ""
+ },
+ "canon-sx70": {
+  "files": [
+   "https://www.canon.ca/dam/products/BUSINESS-UNIT/ITCG/Cameras/Compact-Digital-Cameras/Superzoom-Cameras/PowerShot-SX70-HS/Canon_Powershot-SX70-HS-BLACK_Front_580x580_01.png"
+  ],
+  "source": "Canon",
+  "page": "https://www.canon.ca/en/product?name=PowerShot_SX70_HS",
+  "title": ""
+ },
+ "canon-g1x-iii": {
+  "files": [
+   "https://www.canon.ca/dam/products/BUSINESS-UNIT/ITCG/Cameras/Compact-Digital-Cameras/Expert-Compact-Cameras/PowerShot-G1-X-Mark-III/Canon_PowershotG1X-MarkIII_front_580x580.png"
+  ],
+  "source": "Canon",
+  "page": "https://www.canon.ca/en/product?name=PowerShot_G1_X_Mark_III",
+  "title": ""
+ },
+ "nikon-p1100": {
+  "files": [
+   "https://www.nikon.co.uk/globalassets/digizuite/195998-en-p1100_bk_front_lo-vC6752BBAAA82.png/OptimizelySmallDesktopWebP"
+  ],
+  "source": "Nikon",
+  "page": "https://www.nikon.co.uk/en_GB/product/cameras/coolpix-p1100",
+  "title": ""
+ },
+ "yuneec-typhoon-h-plus": {
+  "files": [
+   "https://yuneec.online/wp-content/uploads/2021/01/hplus-ol-1.jpg",
+   "https://yuneec.online/wp-content/uploads/2021/01/hplus-b1.jpg",
+   "https://yuneec.online/wp-content/uploads/2021/01/hplus-ol-2.jpg"
+  ],
+  "source": "Yuneec",
+  "page": "https://yuneec.online/typhoon-h-plus/",
+  "title": ""
+ },
+ "sony-a7rvi": {
+  "files": [
+   "https://api.photographynews.co.uk/wp-content/uploads/2026/05/Alpha-7R-VI_front-Large-1-Large.jpeg"
+  ],
+  "source": "Photography News",
+  "page": "https://www.photographynews.co.uk/news/sony-announces-the-alpha-7r-vi/"
+ },
+ "sony-fx5": {
+  "files": [
+   "https://cdn.uc.assets.prezly.com/830a0883-f1cd-4194-b011-7f25bec3e921/-/preview/600x600/"
+  ],
+  "source": "Sony",
+  "page": "https://www.sony.eu/presscentre/sony-launches-the-fx5-a-cinema-line-camera-with-a-newly-developed-image-sensor-open-gate-recording-formats-internal-raw-recording-and-enhanced-operability"
+ },
+ "nikon-z5iic": {
+  "files": [
+   "https://imaging.nikon.com/imaging/lineup/mirrorless/z5_2c/img/product_01_01.jpg"
+  ],
+  "source": "Nikon",
+  "page": "https://imaging.nikon.com/imaging/lineup/mirrorless/z5_2c/"
+ },
+ "nikon-z70": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0343/5246/3917/files/Nikon-Z70-Body.jpg"
+  ],
+  "source": "The Camera Store",
+  "page": "https://thecamerastore.com/products/nikon-z70-body"
+ },
+ "hoverair-x1-promax": {
+  "files": [
+   "https://us.hoverair.com/cdn/shop/files/PROMAX_Standard_Hero_c2d2f2ca-15ec-4ca8-ad6a-e5c079acaab3.png"
+  ],
+  "source": "HOVERAir",
+  "page": "https://us.hoverair.com/products/hoverair-x1-pro-promax"
+ },
+ "hoverair-x1-pro": {
+  "files": [
+   "https://us.hoverair.com/cdn/shop/files/PRO_Standard_Hero_c6a6f23b-bc35-47db-aa9e-5315c89e39a9.png",
+   "https://cdn.shopify.com/s/files/1/0796/1362/4605/files/Hero_2x_72872dfb-9c83-4449-bf8a-45641217dcd5.png"
+  ],
+  "source": "HOVERAir",
+  "page": "https://us.hoverair.com/products/hoverair-x1-pro-promax"
+ },
+ "hoverair-x1": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/nKQzwsntBW3qghNX4rkuLC-2000-80.jpg",
+   "https://cdn.mos.cms.futurecdn.net/AwP46mAXRs6CFvhC5vupyU-2000-80.jpg",
+   "https://cdn.mos.cms.futurecdn.net/VjrtBtsrWrhKDrcg5xtomi-2560-80.jpg"
+  ],
+  "source": "Space.com",
+  "page": "https://www.space.com/hoverair-x1-drone-review"
+ },
+ "hoverair-aqua": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0891/9796/9711/files/bg_AQUA.png"
+  ],
+  "source": "HOVERAir",
+  "page": "https://hoverair.com/products/hoverair-aqua"
+ },
+ "parrot-anafi-ai": {
+  "files": [
+   "https://www.parrot.com/assets/s3fs-public/styles/smlossless/public/2022-06/Order-Anafi-Ai-Mobile.jpg"
+  ],
+  "source": "Parrot",
+  "page": "https://www.parrot.com/en/drones/anafi-ai"
+ },
+ "parrot-anafi": {
+  "files": [
+   "https://spectrum.ieee.org/media-library/parrot-anafi-drone.jpg?id=25586105&width=1200&height=600&coordinates=0%2C74%2C0%2C74"
+  ],
+  "source": "IEEE Spectrum",
+  "page": "https://spectrum.ieee.org/review-parrot-anafi-drone"
+ },
+ "parrot-bebop-2": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/LzAiNCzKNndrPtzMo23jpU-1198-80.jpg"
+  ],
+  "source": "Tom's Guide",
+  "page": "https://www.tomsguide.com/us/parrot-bebop-2-drone,review-3259.html"
+ },
+ "freefly-astro": {
+  "files": [
+   "https://www.cined.com/content/uploads/2020/10/Astro-01.jpg",
+   "https://www.cined.com/content/uploads/2020/10/Astro-featured.jpg"
+  ],
+  "source": "CineD",
+  "page": "https://www.cined.com/freefly-introduces-new-astro-drone-platform/"
+ },
+ "freefly-movi-pro": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0257/4181/files/movi-pro-2-movi-pro-intro-hero.jpg"
+  ],
+  "source": "Freefly",
+  "page": "https://freeflysystems.com/movi-pro"
+ },
+ "freefly-movi": {
+  "files": [
+   "https://thegadgetflow.com/wp-content/uploads/2017/12/Movi-Smartphone-Cinema-Robot-04.jpg"
+  ],
+  "source": "Gadget Flow",
+  "page": "https://thegadgetflow.com/product/smartphone-cinema-robot/"
+ },
+ "ricoh-theta-x": {
+  "files": [
+   "https://us.ricoh-imaging.com/cdn/shop/files/theta-x-e1699288026868.png"
+  ],
+  "source": "Ricoh",
+  "page": "https://us.ricoh-imaging.com/product/theta-x/"
+ },
+ "ricoh-theta-z1": {
+  "files": [
+   "https://us.ricoh-imaging.com/cdn/shop/files/theta-z1-51-e1699287846923.png"
+  ],
+  "source": "Ricoh",
+  "page": "https://us.ricoh-imaging.com/product/theta-z1/"
+ },
+ "ricoh-gr-iv-mono": {
+  "files": [
+   "https://us.ricoh-imaging.com/cdn/shop/files/GR_IV_MONO_front_on.jpg"
+  ],
+  "source": "Ricoh",
+  "page": "https://us.ricoh-imaging.com/product/gr-iv-monochrome/"
+ },
+ "ricoh-theta-sc2": {
+  "files": [
+   "https://photorumors.com/wp-content/uploads/2019/11/Ricoh-Theta-SC2-camera.jpg"
+  ],
+  "source": "Photo Rumors",
+  "page": "https://photorumors.com/2019/11/16/ricoh-to-announce-a-new-theta-sc2-camera-next-week/"
+ },
+ "pentax-k3-iii-mono": {
+  "files": [
+   "https://photorumors.com/wp-content/uploads/2024/04/Pentax-K-3-Mark-III-Monochrome-limited-edition-camera-with-HD-PENTAX-DA-20-40mm-f2.8-4ED-Limited-DC-WR-lens-3.jpeg"
+  ],
+  "source": "Photo Rumors",
+  "page": "https://photorumors.com/2024/04/25/ricoh-to-announce-a-new-pentax-k-3-mark-iii-monochrome-limited-edition-camera-with-hd-pentax-da-20-40mm-f-2-8-4ed-limited-dc-wr-lens/"
+ },
+ "bmd-pocket-6k": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/2tinvLfVWW9oVCPrEcNgri-2560-80.jpg"
+  ],
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/blackmagic-pocket-cinema-camera-6k-review"
+ },
+ "bmd-pocket": {
+  "files": [
+   "https://assets.videomaker.com/drpl/articles/16037/319-C5-Blackmagic-pocket-PRIMARY.png"
+  ],
+  "source": "Videomaker",
+  "page": "https://www.videomaker.com/article/16037-blackmagic-design-pocket-cinema-camera-review"
+ },
+ "moza-aircross-2": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0062/9404/4725/products/moza-aircross-2-622228.jpg"
+  ],
+  "source": "MOZA",
+  "page": "https://store.gudsen.com/products/moza-aircross-2"
+ },
+ "moza-air-2s": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/0062/9404/4725/products/moza-air-2s-295202.jpg"
+  ],
+  "source": "MOZA",
+  "page": "https://store.gudsen.com/products/moza-air-2s"
+ },
+ "feiyu-scorp-mini": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/1759/9593/files/ScorpMini_New_Poster1.jpg"
+  ],
+  "source": "FeiyuTech",
+  "page": "https://store.feiyu-tech.com/products/scorp-mini"
+ },
+ "feiyu-scorp-mini-2": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/1759/9593/files/ScorpMini2_4_0294e694-c91a-4131-9284-c11fe281ced4.webp"
+  ],
+  "source": "FeiyuTech",
+  "page": "https://store.feiyu-tech.com/products/feiyu-scorp-mini-2"
+ },
+ "feiyu-pocket-3": {
+  "files": [
+   "https://cdn.shopify.com/s/files/1/1759/9593/files/Feiyu_Pocket_3_Stabilized_Camera_1.jpg"
+  ],
+  "source": "FeiyuTech",
+  "page": "https://store.feiyu-tech.com/products/feiyu-pocket-3"
+ },
+ "feiyu-ak4500": {
+  "files": [
+   "https://www.digitalcamerawarehouse.com.au/assets/full/45273.jpg"
+  ],
+  "source": "Digital Camera Warehouse",
+  "page": "https://www.digitalcamerawarehouse.com.au/feiyutech-ak4500-handheld-gimbal"
+ },
+ "kandao-qoocam-3-ultra": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/iMo2qSbqNWMLDWibBweVXG-2133-80.jpg"
+  ],
+  "source": "TechRadar",
+  "page": "https://www.techradar.com/cameras/360-cameras/kandao-qoocam-3-ultra-review"
+ },
+ "dji-agras-mg-1": {
+  "files": [
+   "https://www.engadget.com/engadget/2015-11-27-dji-farming-drone-water-resistant-dustproof/droneee.jpg"
+  ],
+  "source": "Engadget",
+  "page": "https://www.engadget.com/2015/11/27/dji-farming-drone-water-resistant-dustproof"
+ },
+ "panasonic-bs1h": {
+  "files": [
+   "https://www.cined.com/content/uploads/2021/10/LUMIX-BS1H-featured.jpg"
+  ],
+  "source": "CineD",
+  "page": "https://www.cined.com/panasonic-lumix-bs1h-announced-box-style-full-frame-camera/"
+ },
+ "panasonic-bgh1": {
+  "files": [
+   "https://www.engadget.com/engadget/panasonic-mirrorless-camera-lumix-bgh1-163525921/415543d0-0d6f-11eb-bef6-581a02657d1b.jpg"
+  ],
+  "source": "Engadget",
+  "page": "https://www.engadget.com/panasonic-mirrorless-camera-lumix-bgh1-163525921.html"
+ },
+ "panasonic-shx1": {
+  "files": [
+   "https://www.provideocoalition.com/wp-content/uploads/lumixshx1_002.jpg"
+  ],
+  "source": "ProVideo Coalition",
+  "page": "https://www.provideocoalition.com/panasonic-lumix-shx1-the-first-compact-cinema-camera-in-lumix-history/"
+ },
+ "panasonic-eva1": {
+  "files": [
+   "https://theasc.com/wp-content/uploads/2026/06/Panasonic-AU-EVA1_01_SLANT.jpg",
+   "https://theasc.com/wp-content/uploads/2026/06/Panasonic-AU-EVA1_02_SIDEVIEW.jpg"
+  ],
+  "source": "American Cinematographer",
+  "page": "https://theasc.com/article/panasonics-au-eva1-camera-to-debut/"
+ },
+ "panasonic-fz1000ii": {
+  "files": [
+   "https://img.photographyblog.com/reviews/panasonic_lumix_fz1000_ii/panasonic_lumix_fz1000_ii_01.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_fz1000_ii_review"
+ },
+ "gopro-karma": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/VHEpWxTKSR5mAvXTao9XfF-1920-80.jpg"
+  ],
+  "source": "TechRadar",
+  "page": "https://www.techradar.com/reviews/gadgets/gopro-karma-drone-1328954/review"
+ },
+ "gopro-mission-1-pro-ils": {
+  "files": [
+   "https://gopro.com/on/demandware.static/-/Sites-gopro-products/default/dw229aa4fc/images/Product%20Images/cameras/CHDHW-010-master/plp-product-card-mission1-pro-ils.png"
+  ],
+  "source": "GoPro",
+  "page": "https://gopro.com/en/lk/shop/learn-cameras/mission-1-pro-ils"
+ },
+ "potensic-atom": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/7PomYV2XXJjtqFh8pbLW3C-2000-80.jpg"
+  ],
+  "source": "Space.com",
+  "page": "https://www.space.com/potensic-atom-review"
+ },
+ "potensic-atom-2": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/N9eQHxu3KvtP3dC3CuMmXj-2133-80.jpg",
+   "https://cdn.mos.cms.futurecdn.net/9TUdc2YUphcxhUn33B4o6T-2133-80.jpg"
+  ],
+  "source": "TechRadar",
+  "page": "https://www.techradar.com/cameras/drones/potensic-atom-2-review"
+ },
+ "sony-airpeak-s1": {
+  "files": [
+   "https://pilotinstitute.com/wp-content/uploads/2023/05/image-1-1.jpg"
+  ],
+  "source": "Pilot Institute",
+  "page": "https://pilotinstitute.com/sonys-airpeak-s1-drone-review/"
+ },
+ "skydio-2-plus": {
+  "files": [
+   "https://techgearlab.b-cdn.net/photos/36/23/483826_6745_XXL.jpg"
+  ],
+  "source": "TechGearLab",
+  "page": "https://www.techgearlab.com/reviews/cool-gadgets/drones/skydio-2-plus"
+ },
+ "autel-evo-ii-pro": {
+  "files": [
+   "https://assets.pix-pro.com/uploads/pix-prod/1683806049_Autel-Robotics-EVO-2-PRO-V3-Review-Meta-Image.jpg"
+  ],
+  "source": "Pix-Pro",
+  "page": "https://www.pix-pro.com/blog/autel-evo-2-pro"
+ },
+ "autel-evo-ii": {
+  "files": [
+   "https://uavcoach.com/wp-content/uploads/2020/01/Autel-Evo-II.jpg"
+  ],
+  "source": "UAV Coach",
+  "page": "https://uavcoach.com/autel-evo-2/"
+ },
+ "yuneec-mantis-q": {
+  "files": [
+   "https://techgearlab.b-cdn.net/photos/32/52/446769_9277_XXL.jpg"
+  ],
+  "source": "TechGearLab",
+  "page": "https://www.techgearlab.com/reviews/cool-gadgets/drones/yuneec-mantis-q"
+ },
+ "holystone-hs720g": {
+  "files": [
+   "https://www.firstquadcopter.com/wp-content/uploads/2022/07/HolyStone_HS720G_drone.jpg"
+  ],
+  "source": "First Quadcopter",
+  "page": "https://www.firstquadcopter.com/reviews/holy-stone-hs720g/"
+ },
+ "fimi-x8-se-2022": {
+  "files": [
+   "https://www.firstquadcopter.com/wp-content/uploads/2021/12/Fimi_X8SE_2022_drone_review.jpg"
+  ],
+  "source": "First Quadcopter",
+  "page": "https://www.firstquadcopter.com/reviews/xiaomi-fimi-x8-2022-review/"
+ },
+ "fimi-palm-2": {
+  "files": [
+   "https://www.pergear.com/cdn/shop/products/Fimipalm2_5097797e-77b2-4ca7-b833-ef1fe3767c89_1024x.jpg"
+  ],
+  "source": "Pergear",
+  "page": "https://pergear.com/products/fimi-palm-2-with-tripods"
+ },
+ "manfrotto-mvg460": {
+  "files": [
+   "https://www.manfrotto.com/media/catalog/product/g/i/gimbal-manfrotto-mvg460.jpg",
+   "https://www.manfrotto.com/media/catalog/product/g/i/gimbal-manfrotto-mvg460-camera-side.jpg"
+  ],
+  "source": "Manfrotto",
+  "page": "https://www.manfrotto.com/global-en/professional-3-axis-gimbal-up-to-10-1-lbs-mvg460/"
+ },
+ "manfrotto-mvg220": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/akWxtGtRqBmAcGDPR6pTME-1600-80.jpg"
+  ],
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/news/watch-out-dji-and-zhiyun-manfrotto-enters-the-gimbal-stabilizer-market"
+ },
+ "insta360-ace-pro-3": {
+  "files": [
+   "https://phototrend.fr/wp-content/uploads/2026/12/insta360-ace-pro-3-poignee-xplorer-noire-v2.jpg"
+  ],
+  "source": "Phototrend",
+  "page": "https://phototrend.fr/en/2026/12/insta360-ace-pro-3/"
+ },
+ "insta360-flow-2": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/NhsPZtqkMKVWKeqeYrfotW.jpg"
+  ],
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/cameras/gimbals/insta360-flow-2-review"
+ },
+ "sony-rx1rii": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/inbtGnYR9xUsfke6ZGNUxZ-1595-80.jpg"
+  ],
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/sony-rx1r-ii-review"
+ },
+ "sony-hx99": {
+  "files": [
+   "https://photorumors.com/wp-content/uploads/2018/10/Sony-HX99-compact-camera1.jpg"
+  ],
+  "source": "Photo Rumors",
+  "page": "https://photorumors.com/2018/10/15/sony-hx99-compact-camera-announced-in-the-us/"
+ },
+ "sony-x3000": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/Z28XWTxyBxE9U5ZgRZLHN8-2560-80.jpg"
+  ],
+  "source": "TechRadar",
+  "page": "https://www.techradar.com/reviews/sony-fdr-x3000r"
+ },
+ "garmin-virb-ultra-30": {
+  "files": [
+   "https://c02.purpledshub.com/uploads/sites/39/2019/03/virb-1-1475589054311-yh7f7ds3kzyk-6513324.jpg?w=1200",
+   "https://media.dcrainmaker.com/images/2016/09/DSC_9653.jpg"
+  ],
+  "source": "BikeRadar",
+  "page": "https://www.bikeradar.com/go-outdoors/gear/bike/accessories/helmet-cams/garmin-virb-ultra-30-action-camera-review"
+ },
+ "red-vraptor-x": {
+  "files": [
+   "https://media.newsshooter.com/wp-content/uploads/2024/01/V-RAPTOR-X-1-scaled.jpeg"
+  ],
+  "source": "Newsshooter",
+  "page": "https://www.newsshooter.com/2024/01/25/v-raptor-8k-vv-x-v-raptor-xl-8k-vv-x-global-shutter-cameras/"
+ },
+ "zcam-e2-f6": {
+  "files": [
+   "https://media.newsshooter.com/wp-content/uploads/2020/08/E2-F6-Canon-24-105-v2.jpg"
+  ],
+  "source": "Newsshooter",
+  "page": "https://www.newsshooter.com/2020/09/22/z-cam-e2-f6-full-frame-6k-cinema-camera-review/"
+ },
+ "phaseone-iq4": {
+  "files": [
+   "https://www.engadget.com/engadget/2018-08-29-phase-one-xf-iq4-medium-format-camera/phase-one-xf-iq4.jpg"
+  ],
+  "source": "Engadget",
+  "page": "https://www.engadget.com/2018/08/29/phase-one-xf-iq4-medium-format-camera/"
+ },
+ "hasselblad-907x-100c": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/AUaxrqtPhMBtnv83K5ZZQQ-2560-80.jpg"
+  ],
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/hasselblad-907x-and-cfv-100c-review"
+ },
+ "akaso-brave-7": {
+  "files": [
+   "https://the-gadgeteer.com/wp-content/uploads/2021/04/akaso-brave7-1.jpg",
+   "https://cdn.mos.cms.futurecdn.net/3UeigXHvSusdwHg2Qz2NTa-1920-80.jpg"
+  ],
+  "source": "The Gadgeteer",
+  "page": "https://the-gadgeteer.com/2021/04/16/akaso-brave-7-action-camera-review/"
+ },
+ "aochuan-smart-x-pro": {
+  "files": [
+   "https://www.firstquadcopter.com/wp-content/uploads/2022/04/Smart_X_Pro_gimbal.jpg"
+  ],
+  "source": "First Quadcopter",
+  "page": "https://www.firstquadcopter.com/accessories/gimbals/smart-x-pro-gimbal/"
+ },
+ "olympus-em5": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_om_d_e_m5_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m5_review"
+ },
+ "olympus-em1": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_om_d_e_m1_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m1_review"
+ },
+ "olympus-em5-ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/65392/olympus_om_d_e_m5_mark_ii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m5_mark_ii_review"
+ },
+ "olympus-em10-ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_om_d_e_m10_ii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/previews/olympus_om_d_e_m10_mark_ii_photos"
+ },
+ "olympus-pen-f": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_pen_f_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_pen_f_review"
+ },
+ "olympus-em1-ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/65935/olympus_om_d_em_1_mark_ii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m1_mark_ii_review"
+ },
+ "olympus-em10-iii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/71931/olympus_om_d_e_m10_mark_iii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m10_mark_iii_review"
+ },
+ "olympus-em1x": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_om_d_e_m1x_official_01.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m1x_review"
+ },
+ "olympus-em5-iii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_om_d_e_m5_mark_iii_silver.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m5_mark_iii_review"
+ },
+ "olympus-tg6": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_tough_tg_6.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/previews/olympus_tough_tg_6_photos"
+ },
+ "olympus-em1-iii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_om_d_e_m1_mark_iii.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/olympus_om_d_e_m1_mark_iii_review"
+ },
+ "olympus-ep7": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/olympus_e_p7_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/previews/olympus_pen_e_p7_photos"
+ },
+ "om-1": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/om_system_om_1_hands_on_01.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/om_system_om_1_review"
+ },
+ "om-5": {
+  "files": [
+   "https://cdn.mos.cms.futurecdn.net/ynZGWdkoDHG84B4esgGfCA-2560-80.jpg"
+  ],
+  "source": "Digital Camera World",
+  "page": "https://www.digitalcameraworld.com/reviews/om-system-om-5-review"
+ },
+ "sony-a99ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a99_ii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a99_ii_review"
+ },
+ "sony-a77ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_a77_ii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_a77_ii_review"
+ },
+ "sony-rx0ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sony_rx0_ii_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sony_rx0_ii_review"
+ },
+ "panasonic-lx100ii": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_lx100_ii.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lx100_ii_review"
+ },
+ "panasonic-zs200": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/panasonic_lumix_tz200.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/panasonic_lumix_dmc_tz200_review"
+ },
+ "hasselblad-x1d": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/hasselblad_x1d_50c_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/hasselblad_x1d_50c_review"
+ },
+ "hasselblad-907x-50c": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/hasselblad_907x_50c_01.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/hasselblad_907x_50c_review"
+ },
+ "samsung-nx1": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/samsung_nx1_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/samsung_nx1_review"
+ },
+ "samsung-nx500": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/samsung_nx500_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/samsung_nx500_review"
+ },
+ "sigma-sd-quattro-h": {
+  "files": [
+   "https://www.photographyblog.com/uploads/entryImages/_1200x630_fit_center-center_90_none/sigma_sd_quattro_h_review.jpg"
+  ],
+  "source": "Photography Blog",
+  "page": "https://www.photographyblog.com/reviews/sigma_sd_quattro_h_review"
  }
 }

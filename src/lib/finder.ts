@@ -2,7 +2,7 @@ import { cameras, drones } from '../data';
 import { kits } from '../data/kits';
 import { ACTION_TYPES, type Camera, type Drone } from '../data/types';
 import type { TierKey, Track } from '../data/kits';
-import { scoresFor } from './scoring';
+import { logName, scoresFor } from './scoring';
 
 export type Goal = 'photo' | 'video' | 'hybrid' | 'action' | 'drone';
 export type Use = 'people' | 'sport' | 'travel' | 'vlog' | 'landscape' | 'film' | 'all';
@@ -87,7 +87,8 @@ export function rankAll(a: Required<Answers>): Pick[] {
       if (f.sub250) reasons.push('Under 250 g, so fewer flying rules in most countries');
       reasons.push(`${f.time} min flights, ${f.rangeKm} km range`);
       if (p.cameras.length > 1) reasons.push(`${p.cameras.length} cameras for different focal lengths`);
-      if (p.video.log.length) reasons.push(`${p.video.log[0]} log for colour grading`);
+      const log = logName(p.video.log);
+      if (log) reasons.push(`${log} for colour grading`);
     } else {
       const c = p;
       const w =
@@ -123,7 +124,7 @@ export function rankAll(a: Required<Answers>): Pick[] {
             Math.min(1, (c.photo.eFps || 0) / 15),
             c.sensor.mp >= 20 && c.sensor.mp <= 45 ? 1 : 0.6,
             c.ibis ? 1 : 0.4,
-            c.video.log.length ? 1 : 0.4,
+            logName(c.video.log) ? 1 : 0.4,
             c.body.weight < 750 ? 1 : 0.5,
           ];
           fit += 3 * parts.reduce((x, y) => x + y, 0) - 6 * (1 - Math.min(...parts));
@@ -132,9 +133,13 @@ export function rankAll(a: Required<Answers>): Pick[] {
           break;
         }
         case 'film':
-          fit += (c.video.log.length ? 5 : -8) + (c.video.intRaw ? 5 : 0) + (c.video.openGate ? 3 : 0) + (c.type === 'Cinema' ? (a.size === 'pro' ? 16 : 8) : 0);
-          if (c.type === 'Cinema') reasons.push('Cinema body: XLR audio, timecode, built for crews');
-          if (c.video.log.length) reasons.push(`${c.video.log[0]} log${c.video.intRaw ? ` and internal ${c.video.intRaw}` : ''}`);
+          fit += (logName(c.video.log) ? 5 : -8) + (c.video.intRaw ? 5 : 0) + (c.video.openGate ? 3 : 0) + (c.type === 'Cinema' ? (a.size === 'pro' ? 16 : 8) : 0);
+          if (c.type === 'Cinema') {
+            const has = [['XLR audio', /xlr/i], ['timecode', /timecode/i]] as const;
+            const io = has.filter(([, re]) => c.body.ports.some((x) => re.test(x))).map(([l]) => l);
+            reasons.push(io.length ? `Cinema body with ${io.join(' and ')}` : 'Cinema body, made for filming');
+          }
+          if (logName(c.video.log)) reasons.push(`${logName(c.video.log)}${c.video.intRaw ? ` and internal ${c.video.intRaw}` : ' for colour grading'}`);
           break;
       }
       if (a.size === 'small') fit += c.body.weight < 450 ? 8 : c.body.weight < 650 ? 2 : -8;

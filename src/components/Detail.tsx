@@ -2,12 +2,13 @@ import { useEffect, useRef, useState, type PointerEvent as RPointerEvent } from 
 import { gsap, reducedMotion } from '../lib/motion';
 import { products, sectionOf } from '../data';
 import type { Filmable, Product } from '../data/types';
-import { scoresFor, videoStats, resLabel, type Factor } from '../lib/scoring';
+import { focusKind, hasCamera, headLabel, headScore, isCinema, logName, scoresFor, videoStats, resLabel, type Factor } from '../lib/scoring';
 import { money, specFor } from '../lib/specRows';
 import { Bar, CAT_COLOR, FormatList, FrameRateMatrix, go, ScoreBars, ScoreRing } from './Bits';
 import { BrandLogo, BRAND_COLOR } from './BrandLogo';
 import { creditFor, photosFor, ProductImage } from './ProductImage';
 import { usePhotoSets } from '../lib/photoStore';
+import { SpecSource } from './SpecSource';
 
 export const sensorAspect = (p: Product) => (p.kind === 'camera' && (p.sensor.size === 'Micro Four Thirds' || p.sensor.size === 'Medium Format') ? 4 / 3 : 3 / 2);
 
@@ -117,7 +118,7 @@ function Gallery({ product }: { product: Product }) {
         <div className="thumbs">
           {files.map((f, k) => (
             <button key={f} className={sel === k ? 'on' : ''} onClick={() => go2(k, k > sel ? 1 : -1)} onMouseEnter={() => k !== sel && go2(k, k > sel ? 1 : -1)} aria-label={`View ${k + 1}`}>
-              <img referrerPolicy="no-referrer" src={f} alt="" loading="lazy" />
+              <img referrerPolicy="no-referrer" src={f} alt="" loading="lazy" onError={(e) => ((e.currentTarget.parentElement as HTMLElement).style.display = 'none')} />
             </button>
           ))}
         </div>
@@ -126,10 +127,21 @@ function Gallery({ product }: { product: Product }) {
   );
 }
 
-function FactorList({ title, factors }: { title: string; factors: Factor[] }) {
+/** What the headline score is made of, in one sentence. */
+function scoreBasis(p: Product): string {
+  if (p.kind === 'drone' && !hasCamera(p)) return 'This drone has no camera of its own, so it is scored on flight only.';
+  if (p.kind === 'drone') return 'The overall score is 30% photo, 35% video and 35% flight.';
+  if (p.kind === 'gimbal') return 'The overall score is 30% payload, 20% battery, 30% smart features and 20% portability.';
+  if (isCinema(p)) return 'Cinema cameras are scored on filming only. Built-in stabilisation and autofocus don’t count, because these cameras usually work on rigs with someone pulling focus.';
+  if (!p.video.modes.length) return 'This camera only takes photos, so its overall score is its photo score.';
+  return 'The overall score is the average of photo and video.';
+}
+
+function FactorList({ title, factors, note }: { title: string; factors: Factor[]; note?: string }) {
   return (
     <div className="factors">
       <h4>{title}</h4>
+      {note && <p className="muted small">{note}</p>}
       {factors.map((f, i) => (
         <div key={f.label} className="factor">
           <Bar label={f.label} value={Math.round(f.score)} color={CAT_COLOR[title]} compact delay={i * 60} />
@@ -164,7 +176,7 @@ export function SpecSheet({ product }: { product: Product }) {
 
 export function VideoSection({ product }: { product: Filmable }) {
   const [view, setView] = useState<'grid' | 'list'>('grid');
-  const cf = product.kind === 'camera' ? product.sensor.cropFactor : 1;
+  const cf = product.kind === 'camera' ? product.sensor.cropFactor : null;
   return (
     <>
       <div className="section-head">
@@ -221,15 +233,15 @@ function factsFor(product: Product): [string, string][] {
       ['Sensor', `${product.sensor.mp}MP ${product.sensor.size}`],
       ['Max video', `${resLabel(vs.maxWidth)}${product.video.intRaw ? ' RAW' : ''}`],
       ['4K', vs.fullWidth4k ? `up to ${vs.fullWidth4k}p uncropped` : vs.any4k ? `up to ${vs.any4k}p (cropped)` : 'none'],
-      product.waterproof ? ['Waterproof', `${product.waterproof} m`] : ['Burst', product.photo.eFps ? `${Math.max(product.photo.eFps, product.photo.mechFps ?? 0)} fps` : '—'],
+      product.waterproof ? ['Waterproof', `${product.waterproof} m`] : isCinema(product) && !product.photo.eFps ? ['Log profile', logName(product.video.log) ?? 'None'] : ['Burst', product.photo.eFps ? `${Math.max(product.photo.eFps, product.photo.mechFps ?? 0)} fps` : '—'],
       ['Stabilization', stab],
       ['Weight', `${product.body.weight} g`],
     ];
   }
   return [
-    ['Main camera', `${product.cameras[0].mp}MP ${product.cameras[0].sensor}`],
-    ['Cameras', String(product.cameras.length)],
-    ['Max video', resLabel(vs.maxWidth)],
+    ['Main camera', hasCamera(product) ? `${product.cameras[0].mp}MP ${product.cameras[0].sensor}` : 'Carries yours'],
+    ['Cameras', hasCamera(product) ? String(product.cameras.length) : 'None built in'],
+    ['Max video', hasCamera(product) ? resLabel(vs.maxWidth) : '—'],
     ['Flight time', `${product.flight.time} min`],
     ['Range', `${product.flight.rangeKm} km`],
     ['Weight', `${product.flight.weight} g`],
@@ -242,7 +254,8 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
   const s = scoresFor(product);
   const sec = sectionOf(product);
   const peers = products.filter((p) => p.kind === product.kind && p.id !== product.id);
-  const sameSection = peers.filter((p) => sectionOf(p) === sec);
+  // cinema cameras are scored on filming only, so suggestions stay within the same kind of score
+  const sameSection = peers.filter((p) => sectionOf(p) === sec && isCinema(p) === isCinema(product));
   const alternatives = sameSection
     .filter((p) => Math.abs(p.price - product.price) / product.price <= 0.35 && p.year >= product.year - 2)
     .sort((a, b) => scoresFor(b).overall - scoresFor(a).overall)
@@ -252,7 +265,7 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
   const formats = filmable ? product.video.modes.reduce((n, m) => n + m.fps.length, 0) : 0;
   const tabs: [Tab, string][] = [
     ['overview', 'Overview'],
-    ...(filmable ? ([['video', `Video modes (${formats} formats)`]] as [Tab, string][]) : []),
+    ...(formats ? ([['video', `Video modes (${formats} formats)`]] as [Tab, string][]) : []),
     ['specs', 'Full spec sheet'],
   ];
 
@@ -262,14 +275,7 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
         ← All {sec === 'action' ? 'action & 360 cameras' : sec}
       </button>
 
-      <div className="detail-top">
-        <div className="detail-img">
-          <Gallery product={product} />
-          <div className="photo-tools">
-            <PhotoCredit id={product.id} />
-          </div>
-        </div>
-        <div className="detail-info">
+      <header className="detail-head">
           <div className="rise" style={{ ['--i' as string]: 1 }}>
             <BrandLogo brand={product.brand} size="md" />
             <h1 className="detail-title">{product.model}</h1>
@@ -281,20 +287,21 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
             <span>{product.segment}</span>
             {product.kind === 'camera' && <span>{product.mount}</span>}
           </div>
-          {product.verify && <div className="verify rise">Recent release — double-check specs against the manufacturer page before buying.</div>}
+      </header>
+
+      <div className="detail-top">
+        <div className="detail-img">
+          <Gallery product={product} />
+          <div className="photo-tools">
+            <PhotoCredit id={product.id} />
+          </div>
+        </div>
+        <div className="detail-info">
           <div className="score-panel rise" style={{ ['--i' as string]: 3 }}>
-            <ScoreRing value={s.overall} />
+            <ScoreRing value={s.overall} label={headLabel(product)} />
             <div className="grow">
               <ScoreBars product={product} />
             </div>
-          </div>
-          <div className="facts">
-            {factsFor(product).map(([k, v], i) => (
-              <div key={k} className="fact rise" style={{ ['--i' as string]: 4 + i * 0.5 }}>
-                <span>{k}</span>
-                <b>{v}</b>
-              </div>
-            ))}
           </div>
           <div className="upgrade-box rise" style={{ ['--i' as string]: 7 }}>
             <label>
@@ -318,6 +325,16 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
         </div>
       </div>
 
+          <div className="facts">
+            {factsFor(product).map(([k, v], i) => (
+              <div key={k} className="fact rise" style={{ ['--i' as string]: 4 + i * 0.5 }}>
+                <span>{k}</span>
+                <b>{v}</b>
+              </div>
+            ))}
+          </div>
+          <SpecSource product={product} />
+
       <div className="tabs">
         {tabs.map(([t, l]) => (
           <button key={t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>
@@ -337,7 +354,7 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
                 ))}
               </ul>
             </div>
-            {product.kind === 'drone' && (
+            {product.kind === 'drone' && hasCamera(product) && (
               <div className="panel">
                 <h2>Cameras on board</h2>
                 <div className="dcams">
@@ -356,9 +373,13 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
             )}
             <div className="panel">
               <h2>How it scores</h2>
+              <p className="muted score-note">
+                {scoreBasis(product)}
+                {product.kind === 'camera' && focusKind(product) === 'auto' && s.factors.Photo && ' Autofocus ratings are our own opinion, not a lab test. Everything else is worked out from the specs.'}
+              </p>
               <div className="factors-grid">
                 {Object.entries(s.factors).map(([t, f]) => (
-                  <FactorList key={t} title={t} factors={f} />
+                  <FactorList key={t} title={t} factors={f} note={s.basis === 'film' && t === 'Photo' ? 'For information only. Photos don’t count towards a cinema camera’s score.' : undefined} />
                 ))}
               </div>
             </div>
@@ -404,15 +425,18 @@ export function Detail({ product, toggleCompare, compare }: { product: Product; 
 }
 
 function AltCard({ from, to, i }: { from: Product; to: Product; i: number }) {
-  const d = scoresFor(to).overall - scoresFor(from).overall;
+  const score = headScore(to, [from]);
+  const d = score - headScore(from, [to]);
   return (
     <button className="alt rise" style={{ ['--i' as string]: i }} onClick={() => go(`/vs/${from.id}/${to.id}`)}>
       <ProductImage product={to} size="sm" />
       <div>
-        <div className="brand">{to.brand}</div>
+        <div className="brand">
+          <BrandLogo brand={to.brand} size="xs" />
+        </div>
         <div className="strong">{to.model}</div>
         <div className="muted small">
-          {money(to.price)} · {to.year} · overall {scoresFor(to).overall}{' '}
+          {money(to.price)} · {to.year} · {headLabel(to, [from])} {score}{' '}
           <span className={d > 0 ? 'good' : d < 0 ? 'bad' : ''}>
             ({d > 0 ? '+' : ''}
             {d})

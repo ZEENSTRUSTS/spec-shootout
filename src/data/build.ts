@@ -23,9 +23,10 @@ export interface CamIn {
   fps: [number | null, number]; // mechanical, electronic (0 = no real stills burst)
   pre?: boolean;
   noMech?: boolean;
-  sh?: string; // fastest shutter (default 1/4000)
+  sh?: string; // fastest shutter (default 1/4000; blank on cinema and action cameras unless written)
   shift?: number;
-  rawBits?: number;
+  rawBits?: number; // default 14 on APS-C and larger mirrorless and DSLRs; elsewhere it stays blank unless written
+  stills?: boolean; // cinema bodies: has a real photo mode although it has no burst
   af: [string, number, number, string[]?]; // system, points, photo-AF rating 0-100, subjects
   vaf?: number; // video AF rating (defaults to photo rating)
   ibis?: number;
@@ -105,7 +106,7 @@ export function cam(i: CamIn): Camera {
       size: i.s[0],
       mp: i.s[1],
       type: i.s[2],
-      cropFactor: i.s[3] ?? DEFAULT_CROP[i.s[0]] ?? 1,
+      cropFactor: i.s[3] ?? DEFAULT_CROP[i.s[0]] ?? null, // small sensors: unknown unless written
       isoMin: i.iso[0],
       isoMax: i.iso[1],
       isoExt: i.iso[2],
@@ -115,11 +116,12 @@ export function cam(i: CamIn): Camera {
       eFps: i.fps[1],
       preCapture: !!i.pre,
       mechShutter: !i.noMech,
-      maxShutter: i.sh ?? '1/4000',
+      maxShutter: i.sh ?? (i.type === 'Cinema' || i.type === 'Action' ? '—' : '1/4000'),
       pixelShift: i.shift,
-      rawBits: i.rawBits ?? 14,
+      rawBits: i.rawBits ?? ((i.type === 'Mirrorless' || i.type === 'DSLR') && ['Full Frame', 'APS-C', 'Medium Format'].includes(i.s[0]) ? 14 : undefined),
     },
-    af: { system: i.af[0], points: i.af[1], score: i.af[2], video: i.vaf ?? i.af[2], subjects: i.af[3] ?? ['Face'] },
+    stills: i.stills,
+    af: { system: i.af[0], points: i.af[1], score: i.af[2], video: i.vaf ?? i.af[2], subjects: i.af[3] ?? (/^(fixed|manual) focus/i.test(i.af[0]) ? ['—'] : ['Face']) },
     ibis: i.ibis ? { stops: i.ibis } : null,
     stab: i.stab,
     waterproof: i.wp,
@@ -127,7 +129,9 @@ export function cam(i: CamIn): Camera {
     video: {
       log: i.v.log ?? [],
       codecs: i.v.codecs,
-      maxBit: Math.max(bit, ...i.v.m.map((s) => parseMode(s, bit, ch)).filter((m) => !m.ext).map((m) => m.bit ?? bit)),
+      // the normal codecs only: RAW has its own depth (a camera can record 10-bit 4:2:2 and 12-bit RAW, never "12-bit 4:2:2")
+      maxBit: Math.max(bit, ...i.v.m.map((s) => parseMode(s, bit, ch)).filter((m) => !m.ext && !m.raw).map((m) => m.bit ?? bit)),
+      rawBit: Math.max(0, ...i.v.m.map((s) => parseMode(s, bit, ch)).filter((m) => !m.ext && m.raw).map((m) => m.bit ?? 0)) || null,
       chroma: ch,
       intRaw: i.v.raw ?? null,
       extRaw: i.v.ext ?? null,
@@ -152,6 +156,7 @@ export function cam(i: CamIn): Camera {
 /** Drones: mode strings are "label|WxH|fps,...|camera|quality|note". */
 export interface DroneIn {
   id: string;
+  brand?: Brand; // defaults to DJI
   model: string;
   short?: string;
   year: number;
@@ -172,7 +177,7 @@ export function drone(i: DroneIn): Drone {
   return {
     kind: 'drone',
     id: i.id,
-    brand: 'DJI',
+    brand: i.brand ?? 'DJI',
     model: i.model,
     short: i.short ?? i.model,
     year: i.year,

@@ -29,9 +29,9 @@ export function direct(root: HTMLElement) {
           gsap.from(self.lines, { yPercent: 115, duration: 1.05, ease: EASE.expo, stagger: 0.09, delay: 0.08 + i * 0.05, scrollTrigger: h.classList.contains('home-h') ? once(h) : undefined }),
       });
     });
-    const intro = q('.hero-text > :not(h1), .brand-hero-text > :not(h1), .detail-info .meta, .detail-info .verify');
+    const intro = q('.hero-text > :not(h1):not(.eyebrow), .brand-hero-text > :not(h1):not(.eyebrow), .detail .meta');
     if (intro.length) gsap.from(intro, { autoAlpha: 0, y: 18, duration: 0.8, stagger: 0.07, delay: 0.32 });
-    q('.eyebrow').forEach((e) => gsap.from(e, { autoAlpha: 0, letterSpacing: '0.45em', duration: 1.1, ease: EASE.expo, delay: 0.05 }));
+    q('.eyebrow').forEach((e) => gsap.from(e, { autoAlpha: 0, letterSpacing: '0.12em', duration: 1.1, ease: EASE.expo, delay: 0.05 }));
     q('.brand-hero .logo-xl, .brand-hero .wordmark-xl').forEach((l) => gsap.from(l, { autoAlpha: 0, scale: 0.86, y: 12, duration: 1, ease: EASE.expo }));
   }
 

@@ -1,12 +1,12 @@
 import { useEffect, useRef } from 'react';
 
 /**
- * Kinetic grid background: a faint grid that bends away from the mouse, lights up amber near it,
+ * Kinetic grid background: a faint grid that bends away from the mouse, lights up orange near it,
  * and sends out a ripple on every click/tap.
  *
  * Adapted for this site (from a Tailwind/shadcn component):
- * - transparent canvas, so the existing aurora glows and dot texture show through;
- * - brand colours (amber accent, blue ripple) and very faint lines so text stays easy to read;
+ * - transparent canvas, so the page colour and section bands show through;
+ * - test-chart colours (orange near the pointer, grey ripple) and very faint lines so text stays easy to read;
  * - sharp on high-DPI screens; stops drawing when nothing is moving (saves battery);
  * - the glow fades in/out when the pointer enters/leaves the window instead of jumping;
  * - phones get tap ripples only; reduced-motion users get a still grid.
@@ -22,11 +22,11 @@ const LERP_SPEED = 0.09;
 const NODE_BASE_RADIUS = 1.1;
 const NODE_ACTIVE_RADIUS = 2.6;
 
-const LINE_BASE: RGBA = { r: 255, g: 255, b: 255, a: 0.045 };
-const NODE_BASE: RGBA = { r: 255, g: 255, b: 255, a: 0.09 };
-const ACTIVE: RGBA = { r: 255, g: 181, b: 71, a: 0.75 }; // --accent #ffb547
-const GLOW = '255,181,71';
-const RIPPLE = '78,168,255'; // --c-photo blue
+const LINE_BASE: RGBA = { r: 122, g: 122, b: 121, a: 0.13 };
+const NODE_BASE: RGBA = { r: 122, g: 122, b: 121, a: 0.24 };
+const ACTIVE: RGBA = { r: 216, g: 121, b: 42, a: 0.85 }; // chart orange: reads on paper, ink and every section colour
+const GLOW = '216,121,42';
+const RIPPLE = '122,122,121'; // chart grey
 
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 const mix = (a: RGBA, b: RGBA, t: number) =>

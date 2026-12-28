@@ -41,7 +41,7 @@ export function inlineImage(src: string): Promise<string | null> {
   return cache.get(src)!;
 }
 
-const BG = '#0b0c0f';
+const BG = '#ffffff';
 
 async function snap(node: HTMLElement) {
   return toCanvas(node, { pixelRatio: 2, backgroundColor: BG, cacheBust: false });

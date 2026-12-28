@@ -1,17 +1,18 @@
-import { memo, useEffect, useMemo, useState } from 'react';
+import { Fragment, memo, useEffect, useMemo, useState } from 'react';
 import { brandsIn, inSection, SECTION_INFO, type Section } from '../data';
 import type { Product } from '../data/types';
 import { matchScore } from '../lib/search';
-import { canShoot, scoresFor, videoStats, resLabel } from '../lib/scoring';
+import { canShoot, hasCamera, headLabel, isCinema, scoresFor, videoStats, resLabel } from '../lib/scoring';
 import { money } from '../lib/specRows';
 import { CountUp, go, ScoreBars } from './Bits';
 import { BrandLogo, BRAND_COLOR, BRAND_TAGLINE } from './BrandLogo';
+import { Glyph } from './Glyph';
 import { ProductImage } from './ProductImage';
 import { observeReveal } from '../lib/motion';
 import Masonry from './ui/Masonry';
 import { photosFor } from './ProductImage';
 
-type Sort = 'overall' | 'newest' | 'oldest' | 'price-asc' | 'price-desc' | `bar:${number}`;
+type Sort = 'overall' | 'newest' | 'oldest' | 'price-asc' | 'price-desc' | `bar:${string}`;
 
 export function chips(p: Product): string[] {
   if (p.kind === 'gimbal') {
@@ -23,7 +24,7 @@ export function chips(p: Product): string[] {
     const stab = p.stab === 'gimbal' ? 'Gimbal' : p.stab === 'eis' ? 'EIS' : p.ibis ? `IBIS ${p.ibis.stops}` : 'No IBIS';
     return [`${p.sensor.mp}MP ${size}`, stab, `${resLabel(vs.maxWidth)}${p.video.intRaw ? ' RAW' : ''}`, p.waterproof ? `${p.waterproof} m WP` : p.photo.eFps ? `${Math.max(p.photo.eFps, p.photo.mechFps ?? 0)} fps` : `${vs.any4k ? `4K${vs.any4k}` : resLabel(vs.maxWidth)}`];
   }
-  return [`${p.cameras[0].sensor}`, `${p.cameras.length} cam`, `${p.flight.time} min`, p.flight.sub250 ? '<250 g' : `${p.flight.weight} g`];
+  return [...(hasCamera(p) ? [p.cameras[0].sensor, `${p.cameras.length} cam`] : ['Lifts your camera']), `${p.flight.time} min`, p.flight.sub250 ? '<250 g' : `${p.flight.weight} g`];
 }
 
 const ERAS: [string, number, number][] = [
@@ -147,7 +148,7 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
       .filter(({ match }) => !finderOn || (match && (!uncropped || match.crop <= 1.05)));
     const key = (p: Product) => {
       const s = scoresFor(p);
-      if (sort.startsWith('bar:')) return -s.bars[Number(sort.slice(4))][1];
+      if (sort.startsWith('bar:')) return -(s.bars.find(([l]) => l === sort.slice(4))?.[1] ?? -1);
       switch (sort) {
         case 'price-asc':
           return p.price;
@@ -158,13 +159,16 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
         case 'oldest':
           return p.year;
         default:
-          return -s.overall;
+          // a filming score isn't an all-round score, so cinema cameras get their own ranking after the others
+          return (isCinema(p) ? 1000 : 0) - s.overall;
       }
     };
     // with a search typed and the default sort, show the closest matches first
     if (needle && sort === 'overall') return items.sort((a, b) => matchScore(b.p, needle) - matchScore(a.p, needle));
     return items.sort((a, b) => key(a.p) - key(b.p));
   }, [all, q, brand, type, era, sort, tier, fps, uncropped, minP, maxP, finderOn]);
+
+  const cineAt = sort === 'overall' && !q.trim() ? list.findIndex(({ p }) => isCinema(p)) : -1;
 
   // Progressive rendering: paint the first screenful immediately, then add the rest in small
   // batches between frames so a 250-card section never blocks the page (or its entrance animation).
@@ -206,7 +210,7 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
   return (
     <section>
       {/* ── hero: switches to the brand's logo when a brand is picked ── */}
-      <div className="hero" style={{ ['--brand' as string]: color }}>
+      <div className={`hero ${brand === 'All' ? '' : 'brand-on'}`} style={{ ['--brand' as string]: color }}>
         <div className="hero-glow" key={`glow-${brand}`} />
         {brand === 'All' ? (
           <div className="hero-text" key="all">
@@ -237,7 +241,7 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
             </h1>
             <p className="muted">
               {section === 'gimbals'
-                ? 'DJI, Zhiyun, Moza, FeiyuTech, Hohem and Insta360 gimbals for phones, mirrorless and cinema rigs — payload, battery, tracking and focus control compared.'
+                ? 'Gimbals from DJI, Zhiyun, Moza, FeiyuTech, Hohem, Insta360, Manfrotto and more for phones, mirrorless and cinema rigs — payload, battery, tracking and focus control compared.'
                 : 'Every resolution and frame rate each one records, the crop at each, and a straight answer on whether to upgrade.'}
             </p>
           </div>
@@ -247,7 +251,7 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
             <div className="brand-hero-text">
               <p className="muted">{BRAND_TAGLINE[brand]}</p>
               <span className="eyebrow">
-                <CountUp value={brandCount} /> {info.plural} in this lineup
+                <CountUp value={brandCount} /> {brand} {info.plural} in this lineup
               </span>
             </div>
           </div>
@@ -266,16 +270,20 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
         ))}
       </div>
 
-      {/* ── filter bar ── */}
-      <div className="filterbar glass">
+      <div className="browse">
+      <aside className="browse-rail" aria-label="Filters">
+      <div className="filterbar">
         <input className="search" placeholder={`Search ${info.plural}…`} value={q} onChange={(e) => setQ(e.target.value)} />
         {TYPES[section].length > 0 && (
+          <div className="fgroup">
+          <h4>Type</h4>
           <div className="seg">
             {TYPES[section].map((t) => (
               <button key={t} className={type === t ? 'on' : ''} onClick={() => setType(t)}>
                 {t}
               </button>
             ))}
+          </div>
           </div>
         )}
         <div className="budget">
@@ -291,6 +299,8 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
             <input type="range" min={0} max={PRICES.length - 1} value={hi} aria-label="Maximum price" onChange={(e) => setHi(Math.max(Number(e.target.value), lo + 1))} />
           </div>
         </div>
+        <div className="fgroup">
+        <h4>Released</h4>
         <div className="seg">
           {ERAS.map(([l], i) => (
             <button key={l} className={era === i ? 'on' : ''} onClick={() => setEra(i)}>
@@ -298,28 +308,16 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
             </button>
           ))}
         </div>
-        <label className="sort">
-          Sort
-          <select value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
-            <option value="overall">Overall score</option>
-            {barNames.map((b, i) => (
-              <option key={b} value={`bar:${i}`}>
-                {b} score
-              </option>
-            ))}
-            <option value="newest">Newest first</option>
-            <option value="oldest">Oldest first</option>
-            <option value="price-asc">Price: low → high</option>
-            <option value="price-desc">Price: high → low</option>
-          </select>
-        </label>
+        </div>
       </div>
 
       {/* ── advanced: frame-rate finder ── */}
       {filmable && (
         <div className={`finder ${finder ? 'open' : ''}`}>
           <button className="finder-toggle" onClick={() => setFinder(!finder)} aria-expanded={finder}>
-            <span className="finder-icon">⏱</span>
+            <span className="finder-icon">
+              <Glyph of="⏱" />
+            </span>
             <span>
               <b>Frame-rate finder</b>
               <span className="muted small"> — only show {info.plural} that can record exactly what you shoot</span>
@@ -361,6 +359,9 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
         </div>
       )}
 
+      </aside>
+
+      <div className="browse-main">
       <div className="result-row">
         <p className="muted small">
           Showing <b className="text">{list.length}</b> of {all.length}
@@ -371,10 +372,30 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
             Reset filters
           </button>
         ) : null}
+        {cineAt > 0 && (
+          <button className="link" onClick={() => setType('Cinema')}>
+            Cinema cameras are ranked separately
+          </button>
+        )}
+        <label className="sort">
+          Sort
+          <select value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
+            <option value="overall">Overall score</option>
+            {barNames.map((b) => (
+              <option key={b} value={`bar:${b}`}>
+                {b} score
+              </option>
+            ))}
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="price-asc">Price: low → high</option>
+            <option value="price-desc">Price: high → low</option>
+          </select>
+        </label>
         <div className="view-switch" role="group" aria-label="Layout">
           {VIEWS.map((x) => (
             <button key={x.v} className={view === x.v ? 'on' : ''} aria-pressed={view === x.v} onClick={() => setView(x.v)} title={`${x.label} view`}>
-              <span aria-hidden>{x.icon}</span>
+              <Glyph of={x.icon} size={17} />
               <span className="vs-label">{x.label}</span>
             </button>
           ))}
@@ -386,7 +407,15 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
       ) : (
       <div className={`grid view-${view}`} key={`${brand}-${type}-${era}-${sort}`}>
         {list.slice(0, shown).map(({ p, match }, i) => (
-          <Card key={p.id} p={p} i={i} match={finderOn && fps > 0 ? match : null} fps={fps} picked={compare.includes(p.id)} toggle={() => toggleCompare(p.id)} />
+          <Fragment key={p.id}>
+            {i === cineAt && (
+              <div className="grid-break">
+                <h3>Cinema cameras</h3>
+                <p>Scored on filming only, so they have their own ranking.</p>
+              </div>
+            )}
+            <Card p={p} i={i} match={finderOn && fps > 0 ? match : null} fps={fps} picked={compare.includes(p.id)} toggle={() => toggleCompare(p.id)} />
+          </Fragment>
         ))}
         {!list.length && (
           <div className="empty panel">
@@ -398,6 +427,8 @@ export function Browse({ section, compare, toggleCompare }: { section: Section; 
         )}
       </div>
       )}
+      </div>
+      </div>
     </section>
   );
 }
@@ -425,7 +456,9 @@ function CardView({ p, i, match, fps, picked, toggle }: { p: Product; i: number;
         </div>
         <div className="card-head">
           <div>
-            <div className="brand">{p.brand}</div>
+            <div className="brand">
+              <BrandLogo brand={p.brand} size="xs" />
+            </div>
             <h3>{p.model}</h3>
           </div>
           <div className="price">{money(p.price)}</div>
@@ -438,9 +471,9 @@ function CardView({ p, i, match, fps, picked, toggle }: { p: Product; i: number;
           ))}
         </div>
  <ScoreBars product={p} compact />
-        <span className="card-score" title="Overall score">
+        <span className="card-score" title={isCinema(p) ? 'Filming score' : 'Overall score'}>
           <b>{scoresFor(p).overall}</b>
-          <small>score</small>
+          <small>{isCinema(p) ? 'filming' : 'score'}</small>
         </span>
       </button>
       <label className="cmp-check">
@@ -465,8 +498,9 @@ function PhotoWall({ list }: { list: Product[] }) {
       withPhoto.slice(0, limit).map((p) => ({
         id: p.id,
         img: photosFor(p.id)[0],
+        backups: photosFor(p.id).slice(1),
         title: `${p.brand} ${p.model}`,
-        description: `${p.year} · ${money(p.price)} · ${scoresFor(p).overall} overall`,
+        description: `${p.year} · ${money(p.price)} · ${scoresFor(p).overall} ${headLabel(p)}`,
         alt: `${p.brand} ${p.model}`,
       })),
     [withPhoto, limit],
@@ -477,8 +511,8 @@ function PhotoWall({ list }: { list: Product[] }) {
         items={items}
         columns={narrow ? 2 : 'auto'}
         columnWidth={250}
-        gap={narrow ? 10 : 14}
-        radius={14}
+        gap={2}
+        radius={0}
         animateFrom="bottom"
         stagger={0.03}
         duration={0.6}

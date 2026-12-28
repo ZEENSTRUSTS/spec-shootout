@@ -23,6 +23,8 @@ const HugeiconsIcon = ({ icon: Icon, size, strokeWidth }: { icon: LucideIcon; si
 export interface MasonryItem {
   id: string | number;
   img: string;
+  /** Tried in order if `img` fails to load. */
+  backups?: string[];
   width?: number;
   height?: number;
   title?: string;
@@ -373,6 +375,7 @@ const Masonry = ({
         if (cancelled || !image.naturalWidth) return;
         setMeasured(current => ({ ...current, [keyOf(item)]: image.naturalHeight / image.naturalWidth }));
       };
+      image.referrerPolicy = 'no-referrer';
       image.src = item.img;
     });
     return () => {
@@ -1029,6 +1032,7 @@ const Masonry = ({
             <span className={PARALLAX} data-parallax="">
               <img
                 className={IMAGE}
+                referrerPolicy="no-referrer"
                 src={item.img}
                 alt={item.alt ?? item.title ?? ''}
                 draggable={false}
@@ -1038,7 +1042,17 @@ const Masonry = ({
                   if (image?.complete && image.naturalWidth && !loaded.current.has(id)) markLoaded(id);
                 }}
                 onLoad={() => markLoaded(id)}
-                onError={() => markLoaded(id)}
+                onError={e => {
+                  const node = e.currentTarget;
+                  const next = item.backups?.[Number(node.dataset.tries ?? 0)];
+                  if (!next) {
+                    node.style.visibility = 'hidden';
+                    markLoaded(id);
+                    return;
+                  }
+                  node.dataset.tries = String(Number(node.dataset.tries ?? 0) + 1);
+                  node.src = next;
+                }}
               />
             </span>
             {captionMode !== 'none' && (item.title || item.description) && (

@@ -3,6 +3,8 @@ import { byId } from '../data';
 import { kitFor, tierLabel, TIERS, TRACKS, type Kit, type KitOption, type KitSlot, type TierKey, type Track } from '../data/kits';
 import { money } from '../lib/specRows';
 import { go } from './Bits';
+import { Glyph } from './Glyph';
+import { BrandLogo } from './BrandLogo';
 import { ProductImage } from './ProductImage';
 import ScrollStack, { ScrollStackItem } from './ui/ScrollStack';
 
@@ -59,7 +61,7 @@ export function Kits({ track: t, tier: r }: { track?: string; tier?: string }) {
         {TRACKS.map((x) => (
           <button key={x.key} className={`kit-track ${x.key === track ? 'on' : ''}`} onClick={() => go(`/kits/${x.key}/${tier}`)}>
             <span className="kt-icon" aria-hidden>
-              {x.icon}
+              <Glyph of={x.icon} size={26} />
             </span>
             <b>{x.label}</b>
             <span className="muted small">{x.blurb}</span>
@@ -75,7 +77,7 @@ export function Kits({ track: t, tier: r }: { track?: string; tier?: string }) {
               <button className={x.key === tier ? 'on' : ''} onClick={() => go(`/kits/${track}/${x.key}`)}>
                 <span className="kt-top">
                   <span className="kt-icon" aria-hidden>
-                    {x.icon}
+                    <Glyph of={x.icon} size={18} />
                   </span>
                   <span className="kt-n">Level {i + 1}</span>
                 </span>
@@ -92,7 +94,7 @@ export function Kits({ track: t, tier: r }: { track?: string; tier?: string }) {
         <div>
           <span className="eyebrow">
             <span className="kh-icon" aria-hidden>
-              {TIERS.find((x) => x.key === tier)!.icon}
+              <Glyph of={TIERS.find((x) => x.key === tier)!.icon} size={18} />
             </span>{' '}
             {TRACKS.find((x) => x.key === track)!.label} · {tierLabel(tier, track)}
           </span>
@@ -178,7 +180,9 @@ function ProductOption({ id, why, used }: { id: string; why?: string; used?: num
     <button className="ks-product" onClick={() => go(`/p/${p.id}`)}>
       <ProductImage product={p} size="sm" />
       <div className="ks-pmain">
-        <span className="muted small">{p.brand}</span>
+        <span className="brand">
+          <BrandLogo brand={p.brand} size="xs" />
+        </span>
         <b>
           {p.model} <span className="muted small">· {p.year}</span>
         </b>

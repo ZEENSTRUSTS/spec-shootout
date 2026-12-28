@@ -1,5 +1,8 @@
 export type Kind = 'camera' | 'drone' | 'gimbal';
-export type Brand = 'Sony' | 'Canon' | 'Nikon' | 'Fujifilm' | 'Panasonic' | 'DJI' | 'GoPro' | 'Insta360' | 'Zhiyun' | 'Moza' | 'FeiyuTech' | 'Hohem';
+export type Brand = 'Sony' | 'Canon' | 'Nikon' | 'Fujifilm' | 'Panasonic' | 'DJI' | 'GoPro' | 'Insta360' | 'Zhiyun' | 'Moza' | 'FeiyuTech' | 'Hohem'
+  | 'Hasselblad' | 'Leica' | 'Olympus' | 'OM System' | 'Pentax' | 'Ricoh' | 'Sigma' | 'Blackmagic' | 'RED' | 'ARRI' | 'Z CAM' | 'Kinefinity' | 'Phase One' | 'Samsung' | 'Kodak'
+  | 'Garmin' | 'SJCAM' | 'AKASO' | 'Kandao' | 'FIMI'
+  | 'Antigravity' | 'HoverAir' | 'Autel' | 'Potensic' | 'Holy Stone' | 'Parrot' | 'Skydio' | 'Yuneec' | 'Freefly' | 'Manfrotto' | 'AOCHUAN';
 export type CamType = 'Mirrorless' | 'DSLR' | 'Cinema' | 'Compact' | 'Action' | '360' | 'Pocket gimbal';
 export const ACTION_TYPES: CamType[] = ['Action', '360', 'Pocket gimbal'];
 
@@ -17,6 +20,7 @@ export type SensorSize =
   | '1/2-inch'
   | '1/2.3-inch'
   | '1/1.28-inch'
+  | '1/1.8-inch'
   | '1/1.9-inch'
   | '1/1.1-inch'
   | '1.4-inch'
@@ -64,8 +68,11 @@ export interface Camera {
   segment: string;
   look: CameraLook;
   verify?: boolean;
-  sensor: { size: SensorSize; mp: number; type: string; cropFactor: number; isoMin: number; isoMax: number; isoExt?: string };
-  photo: { mechFps: number | null; eFps: number; preCapture: boolean; mechShutter: boolean; maxShutter: string; pixelShift?: number; rawBits: number };
+  sensor: { size: SensorSize; mp: number; type: string; cropFactor: number | null; isoMin: number; isoMax: number; isoExt?: string };
+  photo: { mechFps: number | null; eFps: number; preCapture: boolean; mechShutter: boolean; maxShutter: string; pixelShift?: number; rawBits?: number };
+  /** cinema bodies only: has a real photo mode even though it has no burst */
+  stills?: boolean;
+  /** score and video are our own 0–100 ratings, not measurements */
   af: { system: string; points: number; score: number; video: number; subjects: string[] };
   ibis: { stops: number } | null;
   stab?: 'gimbal' | 'eis';
@@ -74,7 +81,8 @@ export interface Camera {
   video: {
     log: string[];
     codecs: string[];
-    maxBit: number;
+    maxBit: number; // normal codecs
+    rawBit: number | null; // internal RAW, if any
     chroma: string;
     intRaw: string | null;
     extRaw: string | null;
@@ -112,7 +120,7 @@ export type Obstacle = 'omni-lidar' | 'omni' | 'forward' | 'downward';
 export interface Drone {
   kind: 'drone';
   id: string;
-  brand: 'DJI';
+  brand: Brand;
   model: string;
   short: string;
   year: number;
@@ -143,7 +151,7 @@ export interface Drone {
 export interface Gimbal {
   kind: 'gimbal';
   id: string;
-  brand: 'DJI' | 'Zhiyun' | 'Moza' | 'FeiyuTech' | 'Hohem' | 'Insta360';
+  brand: Brand;
   model: string;
   short: string;
   year: number;

@@ -10,7 +10,7 @@ import type { Product } from '../data/types';
  */
 
 const ROMAN: Record<string, string> = { '1': 'i', '2': 'ii', '3': 'iii', '4': 'iv', '5': 'v', '6': 'vi' };
-const BRAND_ALIASES: Record<string, string> = { Panasonic: 'lumix', Fujifilm: 'fuji', Sony: 'alpha', Canon: 'eos', DJI: 'osmo' };
+const BRAND_ALIASES: Record<string, string> = { Panasonic: 'lumix', Fujifilm: 'fuji', Sony: 'alpha', Canon: 'eos', DJI: 'osmo', 'OM System': 'olympus', Olympus: 'om system', Blackmagic: 'bmpcc bmd black magic', Kodak: 'pixpro', Antigravity: 'insta360', HoverAir: 'hover zero' };
 
 const words = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
 const squash = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
@@ -50,7 +50,7 @@ function index(p: Product): Indexed {
   if (!x) {
     const type = 'type' in p ? p.type : 'cls' in p ? `${p.cls} gimbal` : 'drone';
     // DJI's Mini and Air drones were sold as "Mavic Mini" / "Mavic Air", and people still call them that
-    const extra = p.kind === 'drone' && /^(mini|air)\s/i.test(p.model) ? 'mavic' : '';
+    const extra = p.brand === 'DJI' && p.kind === 'drone' && /^(mini|air)\s/i.test(p.model) ? 'mavic' : '';
     const hay = `${p.brand} ${BRAND_ALIASES[p.brand] ?? ''} ${extra} ${p.model} ${p.short ?? ''} ${p.id} ${type} ${sectionOf(p)} ${p.segment} ${p.year}`;
     const list = words(hay).flatMap((w) => {
       // also split letters from digits so "60d" can be found as "60" and "a7" as "a 7"
