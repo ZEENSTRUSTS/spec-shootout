@@ -27,6 +27,50 @@ function budgets(goal: Goal): Opt<number>[] {
   return o;
 }
 
+/** Slider stops from $0 to $1,000,000: fine steps where most people shop, wider ones as prices climb. */
+const STOPS: number[] = (() => {
+  const out = [0];
+  for (const [end, by] of [[1000, 50], [5000, 100], [10_000, 500], [50_000, 2500], [100_000, 10_000], [1_000_000, 50_000]])
+    while (out[out.length - 1] < end) out.push(out[out.length - 1] + by);
+  return out;
+})();
+const MARKS = [0, 500, 1000, 3000, 10_000, 100_000, 1_000_000];
+const stopFor = (v: number) => STOPS.reduce((best, s, i) => (Math.abs(s - v) < Math.abs(STOPS[best] - v) ? i : best), 0);
+
+function BudgetSlider({ start, onPick }: { start: number; onPick: (v: number) => void }) {
+  const [at, setAt] = useState(() => stopFor(start));
+  const last = STOPS.length - 1;
+  const v = STOPS[at];
+  return (
+    <div className="fq-slide">
+      <div className="fq-slide-top">
+        <label htmlFor="fq-budget">Or slide to your exact budget</label>
+        <output htmlFor="fq-budget">{money(v)}</output>
+      </div>
+      <input
+        id="fq-budget"
+        type="range"
+        min={0}
+        max={last}
+        value={at}
+        style={{ '--at': at / last } as React.CSSProperties}
+        aria-valuetext={money(v)}
+        onChange={(e) => setAt(Number(e.target.value))}
+      />
+      <div className="fq-marks" aria-hidden>
+        {MARKS.map((m) => (
+          <span key={m} style={{ '--at': STOPS.indexOf(m) / last } as React.CSSProperties}>
+            {m >= 1_000_000 ? '$1M' : m >= 1000 ? `$${m / 1000}K` : money(m)}
+          </span>
+        ))}
+      </div>
+      <button className="btn" disabled={v === 0} onClick={() => onPick(v)}>
+        {v === 0 ? 'Slide to set your budget' : `Continue with ${money(v)} →`}
+      </button>
+    </div>
+  );
+}
+
 function uses(goal: Goal): Opt<string>[] {
   if (goal === 'drone')
     return [
@@ -177,6 +221,9 @@ export function Finder() {
               </button>
             ))}
           </div>
+          {qs[step].key === 'budget' && (
+            <BudgetSlider start={a.budget && Number.isFinite(a.budget) ? a.budget : a.goal === 'action' ? 300 : 1500} onPick={(v) => choose(qs[step], v)} />
+          )}
           {step > 0 && (
             <button className="link fq-back" onClick={() => move(step - 1)}>
               ← Back
@@ -191,7 +238,9 @@ export function Finder() {
 }
 
 function labelOf(q: Q, v: unknown) {
-  return (q.opts.find((o) => o.v === v)?.label ?? '—').replace(/^Up to /, '≤ ');
+  const label = q.opts.find((o) => o.v === v)?.label ?? (q.key === 'budget' && typeof v === 'number' ? money(v) : undefined);
+  if (label && q.key === 'budget' && v !== Infinity) return `≤ ${label.replace(/^Up to /, '')}`;
+  return label ?? '—';
 }
 
 function Result({ a, picks, restart }: { a: Required<Answers>; picks: ReturnType<typeof findGear>; restart: () => void }) {

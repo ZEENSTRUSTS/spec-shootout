@@ -65,7 +65,7 @@ export function rankAll(a: Required<Answers>): Pick[] {
       if (u.cost < p.price) ({ cost, estimate } = u), (used = true);
     }
     if (a.cond === 'new' && p.year < THIS_YEAR - 5) continue; // long discontinued
-    if (cost > a.budget * 1.08) continue;
+    if (cost > a.budget) continue; // the budget is a hard limit
 
     const s = scoresFor(p);
     const reasons: string[] = [];
